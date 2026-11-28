@@ -27,7 +27,7 @@ function pl_layout_mode() {
 function pl_page_width() {
 
 	$layout = pagelines_layout_library_data();
-	return $layout->layout_map['content_width'];
+	return (int)$layout->layout_map['content_width'];
 }
 
 /**
@@ -38,7 +38,7 @@ function pl_page_width() {
 function pl_responsive_width() {
 
 	$layout = pagelines_layout_library_data();
-	return $layout->layout_map['responsive_width'];
+	return (int)$layout->layout_map['responsive_width'];
 }
 
 /**
@@ -51,7 +51,7 @@ function pl_content_width() {
 	$mode = pl_layout_mode();
 
 	$layout = pagelines_layout_library_data();
-	return $layout->layout_map[ $mode ][ 'maincolumn_width' ];
+	return (int)$layout->layout_map[ $mode ][ 'maincolumn_width' ];
 }
 
 /**
@@ -64,7 +64,7 @@ function pl_sidebar_width() {
 	$mode = pl_layout_mode();
 
 	$layout = pagelines_layout_library_data();
-	return $layout->layout_map[ $mode ][ 'primarysidebar_width' ];
+	return (int)$layout->layout_map[ $mode ][ 'primarysidebar_width' ];
 }
 
 /**
