@@ -234,7 +234,7 @@ class PageLinesLayout {
 
 					//Account for javascript saving of other layout type
 					$this->main_content->width = $settings['maincolumn_width'];
-					$this->sidebar1->width = $this->content->width - $settings['maincolumn_width'];
+					$this->sidebar1->width = (int)$this->content->width - (int)$settings['maincolumn_width'];
 
 				} elseif($this->layout_mode == $layoutmode && ($layoutmode == 'fullwidth')){
 
@@ -250,11 +250,11 @@ class PageLinesLayout {
 				}
 			}
 
-			$this->margin->width = ($this->builder->width - $this->content->width)/2 - ($this->fudgefactor - 1);
+			$this->margin->width = ((int)$this->builder->width - (int)$this->content->width)/2 - ((int)$this->fudgefactor - 1);
 
-			$this->sidebar2->width = $this->content->width - $this->main_content->width - $this->sidebar1->width;
+			$this->sidebar2->width = (int)$this->content->width - (int)$this->main_content->width - (int)$this->sidebar1->width;
 
-			$this->dynamic_grid->width = $this->content->width/12;
+			$this->dynamic_grid->width = (int)$this->content->width/12;
 
 		}
 
@@ -267,26 +267,26 @@ class PageLinesLayout {
 		*/
 		function set_wrap_dimensions(){
 			if($this->layout_mode == 'two-sidebar-center'){
-				$this->column_wrap->width = $this->main_content->width + $this->sidebar1->width;
+				$this->column_wrap->width = (int)$this->main_content->width + (int)$this->sidebar1->width;
 				$this->sidebar_wrap->width = $this->sidebar2->width;
 
-				$this->clip->width = ($this->main_content->width - (3 * $this->gutter->width))/2 ;
+				$this->clip->width = ((int)$this->main_content->width - (3 * (int)$this->gutter->width))/2 ;
 
 			}elseif($this->layout_mode == 'two-sidebar-right' || $this->layout_mode == 'two-sidebar-left'){
 
 				$this->column_wrap->width = $this->main_content->width;
-				$this->sidebar_wrap->width = $this->sidebar1->width + $this->sidebar2->width;
-				$this->clip->width = ($this->main_content->width - (2 * $this->gutter->width))/2 ;
+				$this->sidebar_wrap->width = (int)$this->sidebar1->width + (int)$this->sidebar2->width;
+				$this->clip->width = ((int)$this->main_content->width - (2 * (int)$this->gutter->width))/2 ;
 
 			}elseif($this->layout_mode == 'one-sidebar-right' || $this->layout_mode == 'one-sidebar-left'){
 				$this->column_wrap->width = $this->main_content->width;
 				$this->sidebar_wrap->width = $this->sidebar1->width;
 
-				$this->clip->width = ($this->main_content->width - (2 * $this->gutter->width))/2 ;
-			}else{
+				$this->clip->width = ((int)$this->main_content->width - (2 * (int)$this->gutter->width))/2 ;
+			} else {
 				$this->sidebar_wrap->width = 0;
-				$this->column_wrap->width = $this->main_content->width;
-				$this->clip->width = ($this->main_content->width - (1 * $this->gutter->width))/2 ;
+				$this->column_wrap->width = (int)$this->main_content->width;
+				$this->clip->width = ((int)$this->main_content->width - (1 * (int)$this->gutter->width))/2 ;
 			}
 		}
 
@@ -361,7 +361,7 @@ class PageLinesLayout {
 		*
 		*/
 		function downscale($actual_pixels, $ratio = 2){
-			return floor($actual_pixels / $ratio);
+			return floor((int)$actual_pixels / $ratio);
 		}
 
 
@@ -478,7 +478,7 @@ class PageLinesLayout {
 		*
 		*/
 		function get_width($target, $context){
-			return sprintf( 'width:%s%%;', ($context != 0 ) ? ( $target / $context ) * 100 : 0 );
+			return sprintf( 'width:%01.1f%%;', ((float)$context != 0 ) ? ( (float)$target / (float)$context ) * 100.0 : 0 );
 		}
 
 
@@ -526,7 +526,7 @@ function pagelines_current_page_content_width() {
 
 	$c_width = $pagelines_layout->layout_map[$mode]['maincolumn_width'];
 
-	if ( !isset( $content_width ) ) $content_width = $c_width - 45;
+	if ( !isset( $content_width ) ) $content_width = (int)$c_width - 45;
 
 }
 
