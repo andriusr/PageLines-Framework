@@ -595,9 +595,11 @@ if( ! class_exists( 'plessc' ) ) {
 
 		// check for a rest
 		$last = end($args);
-		if ($last[0] == "rest") {
-			$rest = array_slice($values, count($args) - 1);
-			$this->set($last[1], $this->reduce(array("list", " ", $rest)));
+		if ($last) {
+			if ($last[0] == "rest") {
+				$rest = array_slice($values, count($args) - 1);
+				$this->set($last[1], $this->reduce(array("list", " ", $rest)));
+			}
 		}
 
 		$this->env->arguments = $assignedValues;
