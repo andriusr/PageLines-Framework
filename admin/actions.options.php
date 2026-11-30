@@ -198,19 +198,16 @@ function pagelines_theme_settings_scripts() {
 
 	// Add Body Class
 	add_filter( 'admin_body_class', 'pagelines_admin_body_class' );
-
+	//Load compatible with UI Layout version jQuery UI - v1.12.1
+	wp_enqueue_script( 'jquery-ui', PL_ADMIN_JS . '/jquery-ui.min.js', array( 'jquery' ), PL_CORE_VERSION );
+	//Current jquery.layout.js version is 1.9.1, compatible with jquery 3.7.1 that ships with WP 7.1.5
+	wp_enqueue_script( 'jquery-layout', PL_ADMIN_JS . '/jquery.layout.min.js', array( 'jquery' ), PL_CORE_VERSION );
 	wp_enqueue_script( 'jquery-ajaxupload', PL_ADMIN_JS . '/jquery.ajaxupload.js', array( 'jquery' ), PL_CORE_VERSION );
 	wp_enqueue_script( 'jquery-cookie', PL_ADMIN_JS . '/jquery.ckie.js', array( 'jquery' ), PL_CORE_VERSION );
-	wp_enqueue_script( 'jquery-ui-core' );
-	wp_enqueue_script( 'jquery-ui-tabs' );
-	wp_enqueue_script( 'jquery-ui-dialog' );
-	wp_enqueue_script( 'script-pagelines-settings', PL_ADMIN_JS . '/script.settings.js', array( 'jquery' ), PL_CORE_VERSION );
-
-	wp_enqueue_script( 'jquery-ui-effects', PL_ADMIN_JS . '/jquery.effects.js', array( 'jquery' ), PL_CORE_VERSION ); // just has highlight effect
-	wp_enqueue_script( 'jquery-ui-draggable' );
-	wp_enqueue_script( 'jquery-ui-sortable' );
+	wp_enqueue_script( 'jquery-ui-effects', PL_ADMIN_JS . '/jquery.effects.js', array( 'jquery' ), PL_CORE_VERSION ); 
+	//Admin panel build scripts	
 	wp_enqueue_script( 'script-pagelines-common', PL_ADMIN_JS . '/script.common.js', array( 'jquery' ), PL_CORE_VERSION );
-
+	wp_enqueue_script( 'script-pagelines-settings', PL_ADMIN_JS . '/script.settings.js', array( 'jquery' ), PL_CORE_VERSION );
 	// Prettify
 	wp_enqueue_script( 'codemirror', PL_ADMIN_JS . '/codemirror/codemirror.js', array( 'jquery' ), PL_CORE_VERSION );
 	wp_enqueue_script( 'codemirror-css', PL_ADMIN_JS . '/codemirror/css/css.js', array( 'jquery' ), PL_CORE_VERSION );
@@ -229,9 +226,7 @@ function pagelines_theme_settings_scripts() {
 
 	wp_enqueue_script( 'thickbox' );
 	wp_enqueue_style( 'thickbox' );
-
-	wp_enqueue_script( 'jquery-layout', PL_ADMIN_JS . '/jquery.layout.js', array( 'jquery' ), PL_CORE_VERSION );
-
+	
 	// PageLines CSS objects
 	pagelines_load_css_relative( 'css/objects.css', 'pagelines-objects' );
 
