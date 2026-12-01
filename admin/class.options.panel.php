@@ -25,7 +25,6 @@ class PLPanel {
 	*/
 	function the_panel( $s = array() ){
 		global $post_ID;
-		global $pagelines_template;
 
 		$defaults = array(
 				'handle'	=> 'plpanel',

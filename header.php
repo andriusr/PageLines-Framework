@@ -22,7 +22,8 @@
  */
 
 pagelines_register_hook('pagelines_before_html'); // Hook
-?><!DOCTYPE html>
+?>
+<!DOCTYPE html>
 <html <?php language_attributes(); ?>>
 <head>
 <?php

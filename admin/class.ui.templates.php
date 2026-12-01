@@ -115,10 +115,7 @@ class PageLinesTemplateBuilder {
 	 *
 	 */
 	function draw_template_select(){
-		global $pagelines_template;
-		global $unavailable_section_areas;
-
-		?>
+?>
 	<div class="template-selector fix">
 		<div class="template-selector-pad fix">
 			<h4 class="over"><?php _e( '1. Select Template Area', 'pagelines' ); ?></h4>
@@ -200,10 +197,8 @@ class PageLinesTemplateBuilder {
 	* @TODO document
 	*
 	*/
-	function _sub_selector($type = 'templates', $class, $title = '', $subtitle = ''){
+	function _sub_selector($type, $class, $title = '', $subtitle = ''){
 		global $pagelines_template;
-
-
 		// The Buttons
 		$buttons = '';
 		foreach($pagelines_template->map[$type]['templates'] as $template => $t){

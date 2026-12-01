@@ -290,7 +290,6 @@ class PageLinesMetaPanel {
 	*/
 	function draw_panel(){
 		global $post_ID;
-		global $pagelines_template;
 
 		// if page doesn't support settings
 		if ( $this->page_for_posts ){
@@ -563,7 +562,6 @@ class PageLinesMetaPanel {
 	*
 	*/
 	function save_sc( $postID ){
-		global $pagelines_template;
 
 		global $post;
 
