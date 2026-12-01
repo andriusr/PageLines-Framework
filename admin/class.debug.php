@@ -4,7 +4,7 @@
  * PageLines Debugging system
  *
  * Enabled in Framework admin 'advanced' tab
- * Show server debug info using special URL
+ * Show server debug info using special URL: /?pldebug=1
  *
  * @package PageLines Framework
  * @subpackage Debugging
@@ -271,9 +271,10 @@ class PageLinesDebug {
 //-------- END OF CLASS --------//
 }
 
-if ( ! is_admin() ) {
+define('PL_DEBUG', 1);
+define('PL_DEBUG_FILE', get_template_directory().'/pagelines.log');
 
+if ( ! is_admin() ) {
 	if( isset( $_GET['pldebug'] ) )
 		new PageLinesDebug;
-
 }
