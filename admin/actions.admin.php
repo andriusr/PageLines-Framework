@@ -160,8 +160,8 @@ function ajax_save_template_map() {
     $section_order =  $_GET['orderdata'];
 
     /** Get array / variable format */
-    parse_str( $section_order );
-
+    parse_str( $section_order, $output );
+	$section = $output['section'];
     /** Selected Template */
     $selected_template = esc_attr( $_GET['template'] );
 
