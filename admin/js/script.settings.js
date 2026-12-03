@@ -381,7 +381,14 @@ function toggleControls(button){
 		function LayoutSelectControl (ClickedLayout){
 			jQuery(ClickedLayout).parent().parent().find('.layout-image-border').removeClass('selectedlayout');
 			jQuery(ClickedLayout).addClass('selectedlayout');
-			jQuery(ClickedLayout).parent().find('.layoutinput').attr("checked", "checked");
+//			console.log('parent class name is ' + jQuery(ClickedLayout).parent().prop("class"));
+			jQuery(ClickedLayout).parent().find('.layoutinput').prop('checked', true);
+		}
+
+		function LayoutRadioControl (ClickedButton){
+			jQuery(ClickedButton).parent().parent().find('.layout-image-border').removeClass('selectedlayout');
+			jQuery(ClickedButton).parent().find('.layout-image-border').addClass('selectedlayout');
+			jQuery(ClickedButton).prop('checked', true);
 		}
 
 
@@ -393,8 +400,6 @@ function toggleControls(button){
 		function deactivateCurrentBuilder() {
 			// Deactivate old builder
 			jQuery('.layout_controls').find('.layouteditor').removeClass('selectededitor');
-		//	if ( window['OuterLayout'] ) window['OuterLayout'].destroy();
-		//	if ( window['InnerLayout'] ) window['InnerLayout'].destroy();
 		}
 
 
@@ -409,19 +414,12 @@ function toggleControls(button){
 			, 	builderwidth = jQuery(".layout-main-content").width() * 2
 			, 	contentpercent = (contentwidth / builderwidth) * 100
 			, 	innereastwidth = jQuery("."+LayoutMode+"  .innereast").width() * 2
-			, 	innerwestwidth = jQuery("."+LayoutMode+"  .innerwest").width() * 2
-			, 	gutterwidth = (jQuery("."+LayoutMode+" #innerlayout .gutter").width()+2) * 2;
-
-
+			, 	innerwestwidth = jQuery("."+LayoutMode+"  .innerwest").width() * 2;
+			innereastwidth = isNaN(innereastwidth) ? 0 : innereastwidth;
+			innerwestwidth = isNaN(innerwestwidth) ? 0 : innerwestwidth;
 			// Don't trigger if content is 0px wide. This means the function was triggered in error or by a browser quirk. (e.g. dragging a tab in Firefox)
 			if( contentwidth > 0 ){
-
-				if(LayoutMode == 'one-sidebar-right' || LayoutMode == 'one-sidebar-left'){var ngutters = 1;}
-				else if (LayoutMode == 'two-sidebar-right' || LayoutMode == 'two-sidebar-left' || LayoutMode == 'two-sidebar-center'){var ngutters = 2;}
-				else if (LayoutMode == 'fullwidth'){var ngutters = 0;gutterwidth = 0}
-
-				var innercenterwidth = contentwidth - innereastwidth - innerwestwidth;
-
+				var innercenterwidth = contentwidth - innereastwidth  - innerwestwidth;
 				jQuery("."+LayoutMode+" #contentwidth .loelement-pad .width span").html(contentwidth);
 				jQuery("."+LayoutMode+" .innercenter .loelement-pad .width span").html(innercenterwidth);
 				jQuery("."+LayoutMode+" .innereast .loelement-pad .width span").html(innereastwidth);
@@ -430,7 +428,7 @@ function toggleControls(button){
 				var primarysidebar = jQuery("."+LayoutMode+" #layout-sidebar-1 .loelement-pad .width span").html();
 				var maincontent = jQuery("."+LayoutMode+" #layout-main-content .loelement-pad .width span").html();
 				var wcontent = jQuery("."+LayoutMode+" #contentwidth .loelement-pad span").html();
-
+				primarysidebar = isNaN(primarysidebar) ? 0 : primarysidebar;
 				jQuery(".layout_controls #input-content-width").val(wcontent);
 
 				jQuery(".layout_controls #input-responsive-width").val(contentpercent);
@@ -495,80 +493,67 @@ function toggleControls(button){
 	///// LAYOUT BUILDER //////
 	function setLayoutBuilder(LayoutMode, margin, innereast, innerwest, gutter){
 
+		var outerLayout, innerLayout;
 
-		var MainLayoutBuilder
-		, 	InnerLayoutBuilder;
+		outerLayout = jQuery("."+LayoutMode+" .layout-main-content").layout({
 
-		window['OuterLayout'] = jQuery("."+LayoutMode+" .layout-main-content").layout({
-
-				center__paneSelector:	".layout-inner-content"
-			,	east__paneSelector:		".margin-east"
-			,	west__paneSelector: 	".margin-west"
-			,	closable:				false	// pane can open & close
-			,	resizable:				true	// when open, pane can be resized
-			,	slidable:				true
-			,	resizeWhileDragging:	true
-			,	west__resizable:		true	// Set to TRUE to activate dynamic margin
-			,	east__resizable:		true	// Set to TRUE to activate dynamic margin
-			,	east__resizerClass: 	'pagelines-resizer-east'
-			,	west__resizerClass: 	'pagelines-resizer-west'
-			,	east__size:				margin
-			,	west__size:				margin
-			, 	east__maxSize:  		188
-			, 	west__maxSize:  		188
-			, 	west__onresize: function (pane, $Pane, paneState) {
-			    var width  = paneState.innerWidth
-				, 	realwidth = width * 2
-				, 	currentElement = jQuery("."+LayoutMode+" .margin-east");
-
-				// This will fire in Firefox in strange times, make sure it's visible before doing anything
-				if(currentElement.is(':visible')){
-					currentElement.width(width);
-					var position = jQuery("."+LayoutMode+" .pagelines-resizer-west").position();
-					jQuery("."+LayoutMode+" .pagelines-resizer-east").css('right', position.left);
-					updateDimensions(LayoutMode, 'margin-resize');
-
-				}
-
-			}
-			, 	east__onresize: function (pane, $Pane, paneState) {
-			    var width  = paneState.innerWidth;
-				var realwidth = width * 2;
-				var currentElement = jQuery("."+LayoutMode+" .margin-west");
-
-				// This will fire in Firefox in strange times, make sure it's visible before doing anything
-				if(currentElement.is(':visible')){
-					currentElement.width(width);
-					var position = jQuery("."+LayoutMode+" .pagelines-resizer-east").css('right');
-					jQuery("."+LayoutMode+" .pagelines-resizer-west").css('left', position);
-					updateDimensions(LayoutMode, 'margin-resize');
-				}
+			center__paneSelector:	".layout-inner-content",
+			east__paneSelector:		".margin-east",
+			west__paneSelector: 	".margin-west",
+			closable:				false,	// pane can open & close
+			resizable:				true,	// when open, pane can be resized
+			slidable:				true,
+			resizeWhileDragging:	true,
+			west__resizable:		true,	// Set to TRUE to activate dynamic margin
+			east__resizable:		true,	// Set to TRUE to activate dynamic margin
+			east__resizerClass: 	'pagelines-resizer-east',
+			west__resizerClass: 	'pagelines-resizer-west',
+			east__size:				margin,
+			west__size:				margin,
+			east__maxSize:  		250,
+			west__maxSize:  		250,
+			west__onresize_end: function (x, ui) {
+				var width = jQuery("."+LayoutMode+" .margin-west").width();
+				var oppositeElement = jQuery("."+LayoutMode+" .margin-east");
+				oppositeElement.width(width);
+				var position = jQuery("."+LayoutMode+" .pagelines-resizer-west").position();
+				jQuery("."+LayoutMode+" .pagelines-resizer-east").css('right', position.left);
+				updateDimensions(LayoutMode, 'margin-resize');
+			},
+			east__onresize_end: function (x, ui) {
+				var width = jQuery("."+LayoutMode+" .margin-east").width();
+				var oppositeElement = jQuery("."+LayoutMode+" .margin-west");
+				oppositeElement.width(width);
+				var position = jQuery("."+LayoutMode+" .pagelines-resizer-east").css('right');
+				jQuery("."+LayoutMode+" .pagelines-resizer-west").css('left', position);
+				updateDimensions(LayoutMode, 'margin-resize');
 			}
 		});
 
-		window['InnerLayout'] = jQuery("."+LayoutMode+" .layout-inner-content").layout({
+		innerLayout = jQuery("."+LayoutMode+" .layout-inner-content").layout({
 
-				    	closable: 				true
-					,   togglerLength_open: 	0
-					,	resizable:				true
-					,	slidable:				false
-					, 	north__resizable: 		false
-					, 	south__resizable: 		false
-					,	resizeWhileDragging:	true
-					,	east__resizerClass: 	'gutter'
-					,	west__resizerClass: 	'gutter'
-					,	east__minSize: 			30
-					,	west__minSize: 			30
-					,	center__minWidth: 		20
-					, 	east__closable:  		false
-					, 	west__closable:  		false
-					,   east__spacing_open:     gutter
-					, 	west__spacing_open: 	gutter
-					,	east__size: 			innereast
-					,	west__size: 			innerwest
-					, 	west__onresize: function (pane, $Pane, paneState) { updateDimensions(LayoutMode, 'Inner West'); }
-					, 	east__onresize: function (pane, $Pane, paneState) {	updateDimensions(LayoutMode, 'Inner East'); }
+			closable: 				true,
+			togglerLength_open: 	0,
+			resizable:				true,
+			slidable:				false,
+			north__resizable: 		false,
+			south__resizable: 		false,
+			west__resizable:		true,	// Set to TRUE to activate dynamic margin
+			east__resizable:		true,	// Set to TRUE to activate dynamic margin
+			resizeWhileDragging:	true,
+			east__resizerClass: 	'gutter-east-open',
+			west__resizerClass: 	'gutter-west-open',
+			east__minSize: 			10,
+			west__minSize: 			10,
+			center__minWidth: 		20,
+			east__closable:  		false,
+			west__closable:  		false,
+			east__spacing_open:     gutter,
+			west__spacing_open: 	gutter,
+			east__size: 			innereast,
+			west__size: 			innerwest,
+			west__onresize_end: function (x, ui) { updateDimensions(LayoutMode, 'Inner West'); },
+			east__onresize_end: function (x, ui) {	updateDimensions(LayoutMode, 'Inner East'); }
 		});
-
 		updateDimensions(LayoutMode, 'Layout Builder');
 	}

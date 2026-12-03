@@ -237,20 +237,22 @@ jQuery(document).ready(function(){
 			?>
 			setLayoutBuilder('<?php echo $layout_mode; ?>', <?php echo $load_margin;?>, <?php echo $load_east;?>, <?php echo $load_west;?>, 10);
 
-			jQuery('.selected_template .layout-builder-select .layout-image-border').click(function(){
+			jQuery(".selected_template .layout-builder-select .layout-image-border, input.layoutinput[type=radio]").on('click', function(e){
 				var LayoutMode;
 				var marginwidth;
 				var innerwestwidth;
 				var innereastwidth;
 				var gtrwidth;
 
-
 				// Get previous selected layout margin
 				var mwidth = jQuery('.selectededitor .margin-west').width(); // substract border
 
 				// Control selector class & visualization
-				LayoutSelectControl(this);
-
+				if (typeof e.currentTarget.name != 'undefined') {
+					LayoutRadioControl(this);
+				} else {
+					LayoutSelectControl(this);
+				}
 
 				// For Layout Builder mode e.g. 'one-sidebar-right'
 				LayoutMode = jQuery(this).parent().find('.layoutinput').val();
