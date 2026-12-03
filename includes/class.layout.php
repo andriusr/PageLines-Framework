@@ -113,11 +113,9 @@ class PageLinesLayout {
 		function get_layout_map(){
 
 			$db_layout_map = ploption('layout');
-
 			$this->layout_map = ( $db_layout_map && is_array($db_layout_map) ) ? $db_layout_map : $this->default_layout_setup();
-
-
-
+			if (defined( 'PL_DEBUG'))
+				error_log(sprintf("PAGELINES LOG: layput_map: %s.\n", print_r($this->layout_map, true)), 3, PL_DEBUG_FILE);
 		}
 
 
@@ -194,8 +192,8 @@ class PageLinesLayout {
 		* @TODO document
 		*
 		*/
-		function get_content_percent( $content_width ){
-			return ( $content_width / $this->builder->width ) * 100;
+		function get_content_percent( int $content_width ){
+			return round(($content_width / $this->builder->width ) * 100, 1);
 		}
 
 
@@ -208,32 +206,31 @@ class PageLinesLayout {
 		function set_layout_data(){
 
 			// Text & IDs
-				$this->hidden->text = '';
-				$this->hidden->id = 'hidden';
+			$this->hidden->text = '';
+			$this->hidden->id = 'hidden';
+			$this->hidden->width = 0;
 
-				$this->main_content->text = __( 'Main Column', 'pagelines' );
-				$this->main_content->id = 'layout-main-content';
+			$this->main_content->text = __( 'Main Column', 'pagelines' );
+			$this->main_content->id = 'layout-main-content';
 
-				$this->sidebar1->text = 'SB1';
-				$this->sidebar1->id = 'layout-sidebar-1';
+			$this->sidebar1->text = 'SB1';
+			$this->sidebar1->id = 'layout-sidebar-1';
 
-				$this->sidebar2->text = 'SB2';
-				$this->sidebar2->id = 'layout-sidebar-2';
+			$this->sidebar2->text = 'SB2';
+			$this->sidebar2->id = 'layout-sidebar-2';
 
 			$this->gutter->width = 30;
 
 			$this->fudgefactor = 24;
 
-			$this->hidden->width = 0;
-
-			$this->content->width = $this->layout_map['content_width'];
+			$this->content->width = (int)$this->layout_map['content_width'];
 			$this->content->percent = $this->get_content_percent( $this->layout_map['content_width'] );
 
 			foreach($this->layout_map as $layoutmode => $settings){
 				if($this->layout_mode == $layoutmode && ($layoutmode == 'one-sidebar-right' || $layoutmode == 'one-sidebar-left')){
 
 					//Account for javascript saving of other layout type
-					$this->main_content->width = $settings['maincolumn_width'];
+					$this->main_content->width = (int)$settings['maincolumn_width'];
 					$this->sidebar1->width = (int)$this->content->width - (int)$settings['maincolumn_width'];
 
 				} elseif($this->layout_mode == $layoutmode && ($layoutmode == 'fullwidth')){
@@ -244,17 +241,17 @@ class PageLinesLayout {
 
 				}elseif($this->layout_mode == $layoutmode) {
 
-					$this->main_content->width = $settings['maincolumn_width'];
-					$this->sidebar1->width = $settings['primarysidebar_width'];
+					$this->main_content->width = (int)$settings['maincolumn_width'];
+					$this->sidebar1->width = (int)$settings['primarysidebar_width'];
 
 				}
 			}
 
-			$this->margin->width = ((int)$this->builder->width - (int)$this->content->width)/2 - ((int)$this->fudgefactor - 1);
+			$this->margin->width = (int)((int)$this->builder->width - (int)$this->content->width)/2 - ($this->fudgefactor - 1);
 
 			$this->sidebar2->width = (int)$this->content->width - (int)$this->main_content->width - (int)$this->sidebar1->width;
 
-			$this->dynamic_grid->width = (int)$this->content->width/12;
+			$this->dynamic_grid->width = (int)($this->content->width/12);
 
 		}
 
@@ -282,11 +279,11 @@ class PageLinesLayout {
 				$this->column_wrap->width = $this->main_content->width;
 				$this->sidebar_wrap->width = $this->sidebar1->width;
 
-				$this->clip->width = ((int)$this->main_content->width - (2 * (int)$this->gutter->width))/2 ;
+				$this->clip->width = (int)(($this->main_content->width - (2 * $this->gutter->width))/2) ;
 			} else {
 				$this->sidebar_wrap->width = 0;
 				$this->column_wrap->width = (int)$this->main_content->width;
-				$this->clip->width = ((int)$this->main_content->width - (1 * (int)$this->gutter->width))/2 ;
+				$this->clip->width = (int)(($this->main_content->width - $this->gutter->width)/2) ;
 			}
 		}
 
@@ -360,8 +357,8 @@ class PageLinesLayout {
 		* @TODO document
 		*
 		*/
-		function downscale($actual_pixels, $ratio = 2){
-			return floor((int)$actual_pixels / $ratio);
+		function downscale(int $actual_pixels, $ratio = 2){
+			return floor($actual_pixels / $ratio);
 		}
 
 
