@@ -75,6 +75,12 @@ class PageLinesTemplate {
 
 	}
 
+	public function hooks() {
+		add_action('pagelines_before_html', array($this, 'run_before_page'));
+		add_action('admin_head', array($this, 'load_section_optionator'));
+		add_action('pagelines_head', array($this, 'hook_and_print_sections'));
+		add_action('wp_footer', array($this, 'print_template_section_scripts'));
+	}
 
 	/**
 	*
@@ -205,6 +211,8 @@ class PageLinesTemplate {
 	function load_sections_on_hook_names(){
 
 		foreach( $this->map as $hook => $h ){
+			if (defined( 'PL_DEBUG'))
+				error_log(sprintf("PAGELINES LOG: load_sections_on_hook_names loading templates hook=%s, name=%s.\n", $hook, $h['name']), 3, PL_DEBUG_FILE);
 
 			$tsections = $this->sections_at_hook( $hook, $h );
 
@@ -381,13 +389,13 @@ class PageLinesTemplate {
 	 */
 	function hook_and_print_sections(){
 
-		foreach( $this->map as $hook_id => $h ){
-
-			if( isset($h['hook']) )
-				add_action( $h['hook'], array(&$this, 'print_section_html') );
-
+		foreach( $this->map as $hook_id => $h ) {
+			if( isset($h['hook']) ) {
+				add_action( $h['hook'], array($this, 'print_section_html') );
+				if (defined( 'PL_DEBUG'))
+					error_log(sprintf("PAGELINES LOG: hook_and_print_sections, adding hook, id=%s, hook=%s.\n", $hook_id, $h['hook']), 3, PL_DEBUG_FILE);
+			}
 		}
-
 	}
 
 	/**
@@ -407,7 +415,8 @@ class PageLinesTemplate {
 			 * Parse through sections assigned to this hook
 			 */
 			foreach( $this->$hook as $key => $sid ){
-
+				if (defined( 'PL_DEBUG'))
+					error_log(sprintf("PAGELINES LOG: print_section_html hook fired, key=%s, sid=%s.\n", $key, $sid), 3, PL_DEBUG_FILE);
 				/**
 				 * This goes through and buffers sections so we can add classes to sections that 'tell the future'
 				 * proved to be extremely hard to implement, and harder to work w/ all wp plugins (get_sidebars conflict)
@@ -1001,7 +1010,8 @@ class PageLinesTemplate {
  * @since 1.0.0
  */
 function build_pagelines_template(){
-	$GLOBALS['pagelines_template'] = new PageLinesTemplate;
+	$GLOBALS['pagelines_template'] = new PageLinesTemplate();
+	$GLOBALS['pagelines_template']->hooks();
 }
 
 /**
@@ -1136,7 +1146,8 @@ function the_template_map() {
 		'version'		=> 'pro',
 		'sections' 		=> array()
 	);
-
+	if (defined( 'PL_DEBUG'))
+		error_log(sprintf("PAGELINES LOG: the_template_map, hook=%s.\n", $template_map['templates']['hook']), 3, PL_DEBUG_FILE);
 	return apply_filters( PAGELINES_TEMPLATE_MAP, $template_map);
 }
 
