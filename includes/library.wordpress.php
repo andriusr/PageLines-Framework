@@ -76,7 +76,11 @@ function fix_wp_login_imageurl( $url ){
 /**
  *  Fix The WordPress Login Image Title
  */
-add_filter('login_headertitle', 'fix_wp_login_imagetitle');
+if ( true == ( version_compare( $wp_version, '5.2', '>=' ))) {
+	add_filter('login_headertext', 'fix_wp_login_imagetitle');
+} else {
+	add_filter('login_headertitle', 'fix_wp_login_imagetitle');
+}
 
 /**
  *
