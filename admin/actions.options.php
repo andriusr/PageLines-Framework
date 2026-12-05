@@ -266,8 +266,16 @@ function load_head(){
 		printf( '<link rel="shortcut icon" href="%s" type="image/x-icon" />', ploption( 'pagelines_favicon' ) );
 
 	// Load on PageLines pages
-	if( isset( $_GET['page'] ) && ( $_GET['page'] == 'pagelines' ) )
-		include( PL_ADMIN . '/admin.head.php' );
+	if( isset( $_GET['page'] )) {
+		if (stripos ($_GET['page'], 'pagelines' ) !== false) {
+			pagelines_register_hook( 'pagelines_admin_help' ); // do hook
+			//For Site Options page
+			if ($_GET['page'] == 'pagelines') {
+				include( PL_ADMIN . '/admin.head.php' );
+			}
+		}
+	} 
+		
 
 }
 

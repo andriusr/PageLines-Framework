@@ -215,7 +215,7 @@ function pagelines_ajax_save_option_callback() {
  *
  * @uses    PageLines_Inline_Help
  */
-add_action( 'admin_init', 'pagelines_inline_help' );
+add_action( 'pagelines_admin_help', 'pagelines_inline_help' );
 function pagelines_inline_help() {
 
 	$pl_help = new PageLines_Inline_Help;
