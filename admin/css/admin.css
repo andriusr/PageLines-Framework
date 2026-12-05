@@ -134,7 +134,7 @@
  */
 
 	.plpanel {
-		min-height: 350px;
+		min-height: 100px;
 
 	}
 	.plpanel p {line-height: 1.65em;}
