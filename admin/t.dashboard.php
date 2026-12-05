@@ -24,9 +24,9 @@ class PageLinesDashboard {
 		if ( ! EXTEND_NETWORK )
 			$dashboards = $this->dashboard_pane('updates', $args);
 
-		// PageLines Blog Dashboard
+		// PageLines Blog Dashboard is dead in 2026, so it is disabled
 
-		$args = array(
+		/* $args = array(
 			'title'		=> __( 'News from the PageLines Blog', 'pagelines' ),
 			'data'		=> PageLines_RSS::get_dash_rss( array( 'feed' => 'http://www.pagelines.com/feed/' ) ),
 			'classes'	=> 'news-dash pl-dash-half pl-dash-space',
@@ -69,7 +69,7 @@ class PageLinesDashboard {
 		);
 
 		$dashboards .= $this->dashboard_pane('extensions', $args);
-
+ */
 
 		return $this->dashboard_wrap($dashboards);
 
@@ -304,11 +304,13 @@ class PageLinesDashboard {
 	function get_updates() {
 
 		$default['story0'] = array(
-			'title'	=>	__( "No new updates available.", 'pagelines' ),
+			'title'	=>	__( "The only way to update is to upload zip file from Themes page. ", 'pagelines' ),
 			'text'	=>	false
 		);
 
-		if ( EXTEND_NETWORK || ! pagelines_check_credentials() )
+		return $default;
+
+		/* if ( EXTEND_NETWORK || ! pagelines_check_credentials() )
 			return $default;
 
 		$updates = json_decode( get_theme_mod( 'pending_updates' ) );
@@ -332,6 +334,6 @@ class PageLinesDashboard {
 		}
 	if( empty( $data ) )
 		return $default;
-	return $data;
+	return $data; */
 	}
 }

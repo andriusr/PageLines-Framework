@@ -269,7 +269,9 @@ if ( is_admin() )
 /**
  * Load updater class
  */
+/* 
+* Pagelines updates are not available as of 2026, so it is disabled
 require_once (PL_ADMIN.'/class.updates.php');
 
 if ( is_admin() )
-	new PageLinesUpdateCheck( PL_CORE_VERSION );
+	new PageLinesUpdateCheck( PL_CORE_VERSION ); */
