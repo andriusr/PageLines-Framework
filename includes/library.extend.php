@@ -94,11 +94,14 @@ function base_check_templates() {
 /**
  *
  * @TODO document
- *
+ * Pagelines API is no longer available in 2026, so do not try to use it
+ * This is left for future developers to configure their own API
  */
 function pagelines_try_api( $url, $args ) {
 
-	$defaults = array(
+	return false;
+
+	/* $defaults = array(
 		'sslverify'	=>	false,
 		'timeout'	=>	5,
 		'body'		=> array()
@@ -116,7 +119,7 @@ function pagelines_try_api( $url, $args ) {
 			return $r;
 		}
 	}
-	return false;
+	return false; */
 }
 
 
