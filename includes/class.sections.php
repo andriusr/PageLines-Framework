@@ -77,11 +77,7 @@ class PageLinesSection {
 
 		global $load_sections;
 		$available = $load_sections->pagelines_register_sections( false, true );
-
 		$type = $this->section_install_type( $available );
-
-		global $load_sections;
-		$available = $load_sections->pagelines_register_sections( false, true );
 		$this->sinfo = $available[$type][$this->class_name];
 
 		// File location information
@@ -674,7 +670,7 @@ class PageLinesSectionFactory {
      *
      * @TODO document
      */
-	function __contruct() { }
+	function __construct() { }
 
 
     /**
@@ -688,7 +684,8 @@ class PageLinesSectionFactory {
      * @TODO document
      */
 	function register($section_class, $args) {
-
+		if (defined( 'PL_DEBUG'))
+			error_log(sprintf("PAGELINES LOG: register: class name =%s.\n", $section_class), 3, PL_DEBUG_FILE);
 		if(class_exists($section_class))
 			$this->sections[$section_class] = new $section_class( $args );
 
