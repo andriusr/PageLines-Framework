@@ -201,38 +201,35 @@ class PLNavBar extends PageLinesSection {
    function section_template( $clone_id, $location = '' ) {
 
 	$passive = ( $location == 'passive' ) ? true : false;
-
+	if (!isset($this->oset)) $this->oset = array();
 	// if fixed mode
 	if( $passive ){
-
 		$width_class = 'navbar-full-width';
 		$content_width_class = 'content';
-		$theme = isset ($this->oset) ? ploption('fixed_navbar_theme', $this->oset ) : ploption( 'fixed_navbar_theme' );
-		$align =  isset ($this->oset) ? ploption( 'fixed_navbar_alignment', $this->oset ) : ploption( 'fixed_navbar_alignment');
-		$hidesearch =  isset ($this->oset) ? ploption( 'fixed_navbar_hidesearch', $this->oset ) : ploption( 'fixed_navbar_hidesearch');
-		$menu = isset ($this->oset) ? ploption( 'fixed_navbar_menu', $this->oset ) : ploption( 'fixed_navbar_menu');
-
+		$theme = ploption('fixed_navbar_theme', $this->oset );
+		$align =  ploption( 'fixed_navbar_alignment', $this->oset );
+		$hidesearch = ploption( 'fixed_navbar_hidesearch', $this->oset );
+		$menu = ploption( 'fixed_navbar_menu', $this->oset );
 	} else {
-
 		$width_class = 'navbar-content-width';
 		$content_width_class = '';
-		$theme = isset ($this->oset) ? ploption('navbar_theme', $this->oset ) : ploption( 'navbar_theme' );
-		$align =  isset ($this->oset) ? ploption( 'navbar_alignment', $this->oset ) : ploption( 'navbar_alignment');
-		$hidesearch =  isset ($this->oset) ? ploption( 'navbar_hidesearch', $this->oset ) : ploption( 'navbar_hidesearch');
-		$menu = isset ($this->oset) ? ploption( 'navbar_menu', $this->oset ) : ploption( 'navbar_menu');
+		$theme = ploption('navbar_theme', $this->oset );
+		$align = ploption( 'navbar_alignment', $this->oset );
+		$hidesearch = ploption( 'navbar_hidesearch', $this->oset );
+		$menu = ploption( 'navbar_menu', $this->oset );
 	}
 
 	$pull = ( $align ) ? 'right' : 'left';
 	$align_class = sprintf( 'pull-%s', $pull );
 	$theme_class =  $theme ? sprintf( ' pl-color-%s', $theme ) : ' pl-color-black-trans';
-	$theme_class = (isset ($this->oset) ? ploption( 'navbar_enable_hover', $this->oset ) :  ploption( 'navbar_enable_hover' )) ? $theme_class . ' plnav_hover' : $theme_class;
-	$brand = isset ($this->oset) ? ploption( 'navbar_logo', $this->oset ) : ploption( 'navbar_logo');
+	$theme_class =ploption( 'navbar_enable_hover', $this->oset ) ? $theme_class . ' plnav_hover' : $theme_class;
+	$brand = ploption( 'navbar_logo', $this->oset );
 	if ($brand && $brand  != '') {
 		$brand = sprintf( '<img src="%s" alt="%s" />', $brand, esc_attr( get_bloginfo('name')));
 	} else {
-		$brand = sprintf( '<h2 class="plbrand-text">%s</h2>', get_bloginfo( 'name' ) );
+		$brand = sprintf( '<h2 class="plbrand-text">%s</h2>', get_bloginfo( 'name' ));
 	}
-    $navbartitle = isset ($this->oset) ? ploption( 'navbar_title', $this->oset ) :  ploption( 'navbar_title');
+    $navbartitle = ploption( 'navbar_title', $this->oset );
 
 	?>
 	<div class="navbar fix <?php echo $width_class.' '.$theme_class; ?>">
