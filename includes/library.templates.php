@@ -310,7 +310,7 @@ function pagelines_head_common(){
 
 	add_action( 'wp_head', 'pagelines_meta_tags', 9 );
 	
-	add_action( 'wp_head', 'pl_scripts_on_ready', 10 );
+	add_action( 'wp_head', 'pagelines_scripts_on_ready', 10 );
 	
 	// Headerscripts option > custom code
 	if ( ploption( 'headerscripts' ) )
@@ -328,7 +328,7 @@ function load_prettify(){
 
 }
 
-function pl_scripts_on_ready(){
+function pagelines_scripts_on_ready(){
 	
 echo pl_source_comment("On Ready"); ?>
 <script> /* <![CDATA[ */
