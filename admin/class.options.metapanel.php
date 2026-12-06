@@ -542,7 +542,7 @@ class PageLinesMetaPanel {
 	* @TODO document
 	*
 	*/
-	function save_bg ( $oid, $postID ) {
+	static function save_bg ( $oid, $postID ) {
 		$bg = OptEngine::_background_image_array();
 
 		foreach($bg as $k => $i){
