@@ -225,6 +225,8 @@ require_once( PL_INCLUDES . '/less.functions.php' );
  */
 require_once( PL_INCLUDES . '/library.plugins.php' );
 
+if ( ploption( 'enable_debug' ) )
+	require_once ( PL_ADMIN . '/class.debug.php');
 
 /**
  * Register and load all sections
@@ -255,8 +257,8 @@ require_once( PL_INCLUDES . '/class.render.css.php' );
  */
 require_once (PL_INCLUDES.'/actions.site.php');
 
-if ( ploption( 'enable_debug' ) )
-	require_once ( PL_ADMIN . '/class.debug.php');
+/* if ( ploption( 'enable_debug' ) )
+	require_once ( PL_ADMIN . '/class.debug.php'); */
 
 /**
  * Run the pagelines_init Hook
