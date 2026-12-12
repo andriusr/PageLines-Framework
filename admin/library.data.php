@@ -46,6 +46,9 @@ function pl_ehtml($text) {
  *
  */
 function pl_html($text) {
+	if($text == null) {
+		return '';
+	}
 	return trim( htmlentities( stripslashes( $text ), ENT_QUOTES, 'UTF-8' ) );
 }
 

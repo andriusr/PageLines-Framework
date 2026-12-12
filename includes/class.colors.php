@@ -73,10 +73,14 @@ class PageLinesColor {
      *
      * @return  mixed|string
      */
-	function get_color( $mode = null, $difference = '10%', $alt = null, $id = null){
-
-		$alt = str_replace('#', '', $alt);
-
+	function get_color( $mode, $difference, $alt, $id = null){
+		
+		if($alt != null) {
+			$alt = str_replace('#', '', $alt);
+		}
+		if ($difference == null) {
+			$difference = '10%';
+		}
 		if(is_string($difference)){
 			$dp = (int) str_replace('%', '', $difference);
 			$diff = $dp/100;
