@@ -21,6 +21,7 @@
  * @since 2.1
  *
  */
+#[\AllowDynamicProperties]
 class PageLinesDebug {
 
 	// Array of debugging information

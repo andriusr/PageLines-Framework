@@ -4,7 +4,7 @@
  *  PageLines Integration Functions
  *
  */
-
+#[\AllowDynamicProperties]
 class PageLinesIntegration {
 
 	public $lesscode = '';

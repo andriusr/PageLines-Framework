@@ -1,5 +1,5 @@
 <?php
-
+#[\AllowDynamicProperties]
 class PageLines_RSS {
 
 	function __construct() {

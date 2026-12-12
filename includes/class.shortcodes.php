@@ -52,7 +52,7 @@
  *  39. Enqueue jQuery
  *  40. Enqueue Bootstrap JS
  */
-
+#[\AllowDynamicProperties]
 class PageLines_ShortCodes {
 
 

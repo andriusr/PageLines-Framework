@@ -9,6 +9,7 @@
  *  @since 2.0.b16
  *
  */
+#[\AllowDynamicProperties]
 class ProfileEngine {
 
 	public $tabs = array( );

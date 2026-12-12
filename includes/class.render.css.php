@@ -1,6 +1,6 @@
 <?php
 
-
+#[\AllowDynamicProperties]
 class PageLinesRenderCSS {
 
 	var $lessfiles;

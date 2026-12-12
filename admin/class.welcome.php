@@ -5,6 +5,7 @@
  * This generates and returns the Welcome Page of the theme's Global Settings
  *
  */
+#[\AllowDynamicProperties]
 class PageLinesWelcome {
 
 	/**

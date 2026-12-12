@@ -5,6 +5,7 @@
  *
  *
  */
+#[\AllowDynamicProperties]
 class PageLinesFoundry {
 
 	var $gfont_base_uri = 'fonts.googleapis.com/css?v2&family=';

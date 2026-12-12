@@ -6,6 +6,7 @@
  * @subpackage  Posts
  * @since       2.0.b2
  */
+#[\AllowDynamicProperties]
 class PageLinesPosts {
 
 	var $tabs = array();

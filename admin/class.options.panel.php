@@ -7,6 +7,7 @@
  *  @since 2.0
  *
  */
+#[\AllowDynamicProperties]
 class PLPanel {
 
 

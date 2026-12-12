@@ -4,7 +4,7 @@
  *  PageLines Theme Support
  *
  */
-
+#[\AllowDynamicProperties]
 class PageLinesThemeSupport {
 
 	private $base_color = null;

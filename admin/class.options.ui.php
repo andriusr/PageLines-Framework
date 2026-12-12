@@ -10,7 +10,7 @@
  *  @since 4.0
  *
  */
-
+#[\AllowDynamicProperties]
 class PageLinesOptionsUI {
 
 /*

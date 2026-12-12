@@ -8,7 +8,7 @@
  *
  */
 
-
+#[\AllowDynamicProperties]
 class PageLinesAccount {
 
 	function __construct(){
