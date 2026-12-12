@@ -102,7 +102,8 @@ class PLPanel {
 	function head( $title, $tag, $stext ){
 
 		global $post_ID;
-		$pl_link_url = ($this->s['type'] == 'meta' && $post_ID) ? esc_url( get_permalink($post_ID) ) : home_url();
+		$permalink = get_permalink($post_ID);
+		$pl_link_url = ($this->s['type'] == 'meta' && $post_ID && $permalink) ? esc_url($permalink) : home_url();
 		$pl_link_title = ($this->s['type'] == 'meta' && $post_ID) ? __('View Page &rarr;', 'pagelines') : __('View Site &rarr;', 'pagelines');
 		?>
 

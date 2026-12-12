@@ -538,12 +538,13 @@
 	*/
 	function plugin_delete( $type, $file, $path, $uploader, $checked ) {
 
+		if ($file == null) return;
 		$this->wp_libs();
 
 		if ( !$checked )
 			$this->check_creds( 'extend', WP_PLUGIN_DIR );
 		global $wp_filesystem;
-		delete_plugins( array( ltrim( $file, '/' ) ) );
+		delete_plugins( array( ltrim( (string)$file, '/' ) ) );
 		$message = __( 'Plugin Deleted.', 'pagelines' );
 		$text = '&extend_text=plugin_delete#your_plugins';
 		$this->page_reload( PL_ADMIN_STORE_SLUG . $text, null, $message );
@@ -558,6 +559,7 @@
 	*/
 	function plugin_upgrade( $type, $file, $path, $uploader, $checked, $dash ) {
 
+		if ($file == null) return;
 		$this->wp_libs();
 
 		if ( !$checked )
@@ -567,7 +569,7 @@
 		$skin = new PageLines_Upgrader_Skin();
 		$upgrader = new Plugin_Upgrader( $skin );
 
-		$active = is_plugin_active( ltrim( $file, '/' ) );
+		$active = is_plugin_active( ltrim( (string)$file, '/' ) );
 		deactivate_plugins( array( $file ) );
 
 		$wp_filesystem->delete( trailingslashit( WP_PLUGIN_DIR ) . $path, true, false  );
@@ -575,7 +577,7 @@
 
 		$this->sandbox( WP_PLUGIN_DIR . $file, 'plugin');
 		if ( $active )
-			activate_plugin( ltrim( $file, '/' ) );
+			activate_plugin( ltrim( (string)$file, '/' ) );
 		// Output
 		$message = __( 'Plugin Upgraded.', 'pagelines' );
 		$text = '&extend_text=plugin_upgrade#your_plugins';
