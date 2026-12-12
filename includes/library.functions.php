@@ -798,7 +798,7 @@ function plprint( $data, $title = false, $echo = false) {
 	if ( $echo )
 		echo $data;
 	elseif ( false === $echo )
-		add_action( 'shutdown', create_function( '', sprintf('echo \'%s\';', $data) ) );
+		add_action( 'shutdown', function () use ($data) {sprintf('echo \'%s\';', $data);} );
 	else
 		return $data;
 }
@@ -1253,8 +1253,8 @@ function pl_debug( $text = '', $before = "\n/*", $after = '*/' ) {
 	if ( ! is_pl_debug() )
 		return;
 
-	$out = sprintf( 'echo "%s %s %s";', $before, $text, $after );
-	add_action( 'shutdown', create_function( '', $out ), 9999 );
+	$out = sprintf( "%s %s %s", $before, $text, $after );
+	add_action( 'shutdown', function () use ($out) {echo $out;}, 9999 );
 
 }
 
