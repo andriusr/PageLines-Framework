@@ -33,12 +33,12 @@ class PageLinesTypeUI {
 	 */
 	function build_typography_control($oid, $o){
 
-
+		$select_string =  __('Select Font', 'pagelines');
+		$preview_string = __('Preview', 'pagelines');
 		$preview_styles = '';
-
 		$preview_styles = $this->foundry->get_type_css( ploption($oid) );
-
-		echo OptEngine::input_label( get_pagelines_option_id($oid, 'font'), __('Select Font', 'pagelines'));
+		
+		echo OptEngine::input_label( get_pagelines_option_id($oid, 'font'), $select_string);
 
 		$opts = $this->get_opts($oid, $o, pagelines_sub_option($oid, 'font'));
 
@@ -48,7 +48,7 @@ class PageLinesTypeUI {
 
 		?>
 		<div class="font_preview_wrap">
-			<?php echo OptEngine::input_label( '', __('Preview', 'pagelines')); ?>
+			<?php echo OptEngine::input_label( '', $preview_string); ?>
 			<div class="font_preview" >
 				<div class="font_preview_pad" style='<?php echo $preview_styles;?>' >
 					The quick brown fox jumps over the lazy dog.
@@ -83,13 +83,9 @@ class PageLinesTypeUI {
 	*/
 	function fonts_option($oid, $o){
 
-
 		echo OptEngine::input_label($o['input_id'], $o['inputlabel']);
 		echo OptEngine::input_select($o['input_id'], $o['input_name'], $this->get_opts($oid, $o, $o['val']), 'fontselector');
-
-
 	}
-
 
 	/**
 	*
@@ -153,7 +149,7 @@ class PageLinesTypeUI {
 	function get_type_advanced($oid, $o){ ?>
 		<div class="type_advanced">
 			<?php echo OptEngine::input_label( get_pagelines_option_id($oid, 'selectors'), __('Additional Selectors', 'pagelines')); ?>
-			<textarea class=""  name="<?php pagelines_option_name($oid, 'selectors'); ?>" id="<?php pagelines_option_id($oid, 'selectors'); ?>" rows="3"><?php esc_attr_e( pagelines_sub_option($oid, 'selectors'), 'pagelines' ); ?></textarea>
+			<textarea class=""  name="<?php pagelines_option_name($oid, 'selectors'); ?>" id="<?php pagelines_option_id($oid, 'selectors'); ?>" rows="3"><?php esc_attr( pagelines_sub_option($oid, 'selectors') ); ?></textarea>
 		</div>
 	<?php }
 

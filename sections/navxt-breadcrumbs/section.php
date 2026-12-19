@@ -5,7 +5,7 @@
 	Author URI: http://www.simplemama.com/
 	External: http://www.simplemama.com/navxt-breadcrumbs/
 	Demo: http://www.simplemama.com/navxt-breadcrumbs/
-	Description: NavXT Breadcrumbs allows you to display post hierarchy for reader and SEO benefit. This section requires that the NavXT Breadcrumbs Wordpress plugin be installed and creates a seamless integration with PageLines Framework.
+	Description: NavXT Breadcrumbs allows you to display post hierarchy for reader and SEO benefit. This section requires that the NavXT Breadcrumbs WordPress plugin be installed and creates a seamless integration with PageLines Framework.
 	Version: 1.0
 	Class Name: NavXTBreadcrumbs
 	Workswith: main, header, morefoot, footer

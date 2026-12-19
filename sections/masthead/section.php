@@ -147,7 +147,7 @@ class PLMasthead extends PageLinesSection {
 					)
 				),
 				'masthead_menu' => array(
-					'shortexp'	=> __('Choose a Wordpress menu to display (optional)', 'pagelines'),
+					'shortexp'	=> __('Choose a WordPress menu to display (optional)', 'pagelines'),
 						'type' 			=> 'select_menu',
 						'title'			=> 'Masthead Menu',
 						'inputlabel' 	=> 'Select Masthead Menu',
