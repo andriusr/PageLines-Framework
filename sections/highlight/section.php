@@ -110,10 +110,10 @@ class PageLinesHighlight extends PageLinesSection {
 				if( $h_splash_position != 'notext' ){
 
 					if($h_head)
-						printf('<h1 class="highlight-head">%s</h1>', __( $h_head, 'pagelines' ) );
+						printf('<h1 class="highlight-head">%s</h1>', $h_head);
 
 					if($h_subhead)
-						printf('<h3 class="highlight-subhead subhead">%s</h3>', __( $h_subhead, 'pagelines' ) );
+						printf('<h3 class="highlight-subhead subhead">%s</h3>', $h_subhead);
 
 				}
 
