@@ -899,15 +899,6 @@ class PageLinesOptionsArray {
 
 		$a = array(
 			'icon'			=> PL_ADMIN_ICONS.'/settings.png',
-
-			'google_ie' => array(
-					'default'	=> false,
-					'type'		=> 'check',
-					'inputlabel'=> __( 'Include Google IE Compatibility Script?', 'pagelines' ),
-					'title'		=> __( 'Google IE Compatibility Fix', 'pagelines' ),
-					'shortexp'	=> __( 'Include a Google JS script that fixes problems with IE', 'pagelines' ),
-					'exp'		=> __( "More info on this can be found <a target='_blank' href='http://code.google.com/p/ie7-js/'>here</a>.", 'pagelines' )
-			),
 			'load_prettify_libs' => array(
 					'default'	=> false,
 					'type'		=> 'check',
