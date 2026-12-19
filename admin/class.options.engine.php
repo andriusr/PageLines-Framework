@@ -823,7 +823,7 @@ class OptEngine {
 	 */
 	function _get_image_upload_option( $oid, $o ){
 
-		$up_url = OptEngine::input_text($o['input_id'], $o['input_name'], esc_url($o['val']), 'regular-text uploaded_url', 'text', '', $o['placeholder']);
+		$up_url = OptEngine::input_text($o['input_id'], $o['input_name'], esc_url((string)$o['val']), 'regular-text uploaded_url', 'text', '', $o['placeholder']);
 
 		$button_id = (isset($o['special'])) ? $oid.'OID'.$o['special'] : $oid;
 
@@ -841,7 +841,7 @@ class OptEngine {
 			$image_library_url = add_query_arg( array('oid' => $o['input_id'], 'context' => 'pl-custom-attach', 'TB_iframe' => 1), $image_library_url );
 		?>
 
-			<a id="choose-from-library-link" class="button thickbox" href="<?php echo esc_url( $image_library_url ); ?>">
+			<a id="choose-from-library-link" class="button thickbox" href="<?php echo esc_url( (string)$image_library_url ); ?>">
 				<?php _e( 'Select From Library', 'pagelines' ); ?>
 			</a>
 
