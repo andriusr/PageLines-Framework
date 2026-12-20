@@ -32,7 +32,7 @@ class PageLinesNoPosts extends PageLinesSection {
 	<?php else: ?>
 
 				<h2 class="hugetext center"><?php _e('404!','pagelines');?></h2>
-				<p class="subhead center"><?php _e('Sorry, This Page Does not exist.', 'pagelines');?><br/><?php _e('Go','pagelines');?> <a href="<?php echo home_url(); ?>"><?php _e('home','pagelines');?></a> <?php _e('or try a search?', 'pagelines');?></p>
+				<p class="subhead center"><?php _e('Sorry, This Page Does not exist.', 'pagelines');?><br/><?php _e('Go','pagelines');?> <a href="<?php echo esc_url(home_url()); ?>"><?php _e('home','pagelines');?></a> <?php _e('or try a search?', 'pagelines');?></p>
 
 	<?php endif;?>
 		<div class="center fix"><?php get_search_form(); ?> </div>

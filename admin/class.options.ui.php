@@ -90,7 +90,7 @@ class PageLinesOptionsUI {
 											echo apply_filters( 'pagelines_settings_main_title', $panel_title );
 
 										?>
-										<a class='btag grey viewsitetag' href="<?php echo home_url();?>" target="_blank" style="display: none;">View Your Site &rarr;</a>
+										<a class='btag grey viewsitetag' href="<?php echo esc_url(home_url());?>" target="_blank" style="display: none;">View Your Site &rarr;</a>
 									</div>
 									<div class="ohead-title-right">
 										<?php if($this->set['show_save']):?>
