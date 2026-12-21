@@ -52,7 +52,7 @@ require_once( PL_INCLUDES . '/init.globals.php');
  * Localization - Needs to come after config_theme and before localized config files
  */
 require_once( PL_INCLUDES . '/library.I18n.php');
-//Since WP 6.7.1 textdomain load should be done at init time or later
+//Since WP 6.7.1 textdomain load should be done at init time or later; right now we are trying to load translation strings much earlier than that in require_once files below; TODO debug stacktraces from where it comes
 add_action('init', 'pl_load_localisation');
 
 /**
