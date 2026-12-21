@@ -8,6 +8,7 @@
  *  @since 2.0.b22
  *
  */
+#[\AllowDynamicProperties]
 class PageLinesLess {
 
 	private $lparser = null;

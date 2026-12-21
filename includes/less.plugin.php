@@ -1413,7 +1413,7 @@ if( ! class_exists( 'plessc' ) ) {
 		}
 
 		// type based operators
-		$fname = "op_${ltype}_${rtype}";
+		$fname = "op_{$ltype}_{$rtype}";
 		if (is_callable(array($this, $fname))) {
 			$out = $this->$fname($op, $left, $right);
 			if (!is_null($out)) return $out;
@@ -2035,6 +2035,7 @@ if( ! class_exists( 'plessc' ) ) {
 // responsible for taking a string of LESS code and converting it into a
 // syntax tree
 if( ! class_exists( 'plessc_parser' ) ) {
+#[\AllowDynamicProperties]
 class plessc_parser {
 	static protected $nextBlockId = 0; // used to uniquely identify blocks
 
@@ -3197,7 +3198,7 @@ class plessc_parser {
 		if ($eatWhitespace === null) $eatWhitespace = $this->eatWhiteDefault;
 
 		$r = '/'.$regex.($eatWhitespace && !$this->writeComments ? '\s*' : '').'/Ais';
-		if (preg_match($r, $this->buffer, $out, null, $this->count)) {
+		if (preg_match($r, $this->buffer, $out, 0, $this->count)) {
 			$this->count += strlen($out[0]);
 			if ($eatWhitespace && $this->writeComments) $this->whitespace();
 			return true;
