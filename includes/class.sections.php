@@ -114,7 +114,8 @@ class PageLinesSection {
 			'active'	=> true,
 			'mode'		=> null
 		);
-		load_plugin_textdomain($this->id, false, sprintf( 'pagelines-sections/%s/lang', $this->id ) );
+// pagelines-sections folder does not exists in 2.5.1. Most likely related to paid plugins.
+//		load_plugin_textdomain($this->id, false, sprintf( 'pagelines-sections/%s/lang', $this->id ) );
 
 
 	}
