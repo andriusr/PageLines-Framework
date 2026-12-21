@@ -21,7 +21,6 @@ class SimpleNav extends PageLinesSection {
 	*/
 	function section_persistent(){
 		register_nav_menus( array( 'simple_nav' => __( 'Simple Nav Section', 'pagelines' ) ) );
-
 	}
 
 	/**

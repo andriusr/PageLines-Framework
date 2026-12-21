@@ -18,7 +18,11 @@ class PLMasthead extends PageLinesSection {
 
     var $tabID = 'masthead_meta';
 
-    function section_head( $clone_id ) {
+    function section_persistent(){
+			register_nav_menus( array( 'masthead_nav' => __( 'Masthead Section Navigation', 'pagelines' ) ) );
+	}
+	
+	function section_head( $clone_id ) {
 
     	if(ploption('pagelines_masthead_html',$this->oset)) { ?>
 	    		<script>
@@ -244,6 +248,7 @@ class PLMasthead extends PageLinesSection {
 					array(
 						'menu_class'  => 'quick-links',
 						'menu' => $mast_menu,
+						'theme_location'=>'masthead_nav',
 						'container' => null,
 						'container_class' => '',
 						'depth' => 1,

@@ -35,6 +35,7 @@ class PLNavBar extends PageLinesSection {
 
 	function section_persistent() {
 
+		register_nav_menus( array( 'fixed_nav' => __( 'Resposive&Sticky Navigation', 'pagelines' ) ) );
 
 		$header_options = array(
 			'navbar_fixed' => array(
@@ -259,6 +260,7 @@ class PLNavBar extends PageLinesSection {
 						array(
 							'menu_class'		=> 'font-sub navline pldrop ' . $align_class,
 							'menu'				=> $menu,
+							'theme_location'=>'fixed_nav',
 							'container'			=> null,
 							'container_class'	=> '',
 							'depth'				=> 3,

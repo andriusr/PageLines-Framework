@@ -22,6 +22,8 @@ class PageLinesSecondNav extends PageLinesSection {
 	*/
 	function section_persistent(){
 
+		register_nav_menus( array( 'secondary_nav' => __( 'Secondary Navigation Menu', 'pagelines' ) ) );
+
 			$metatab_array = array(
 					'_second_nav_menu' => array(
 						'type' 			=> 'select_menu',
@@ -47,6 +49,7 @@ class PageLinesSecondNav extends PageLinesSection {
 			wp_nav_menu(
 				array(
 					'menu_class'  => 'secondnav_menu fix lcolor3',
+					'theme_location'=>'secondary_nav',
 					'menu' => $second_menu,
 					'container' => null,
 					'container_class' => '',
