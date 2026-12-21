@@ -31,19 +31,11 @@ function cmath( $color ) {
 }
 
 function pl_get_theme_data( $stylesheet = null, $header = 'Version') {
-
-	if ( function_exists( 'wp_get_theme' ) ) {
-		return wp_get_theme( basename( $stylesheet ) )->get( $header );
-	} else {
-		$data = get_theme_data( sprintf( '%s/themes/%s/style.css', WP_CONTENT_DIR, basename( $stylesheet ) ) );
-		return $data[ $header ];
-	}
+	
+	return wp_get_theme( basename( $stylesheet ) )->get( $header );
 }
 
 function pl_get_themes() {
-
-	if ( ! class_exists( 'WP_Theme' ) )
-		return get_themes();
 
 	$themes = wp_get_themes();
 
