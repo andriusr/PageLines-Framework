@@ -702,8 +702,8 @@ function pagelines_main_logo( $location = null ){
 
 		$logo = apply_filters('pagelines_logo_url', esc_url(ploption('pagelines_custom_logo', $oset) ), $location);
 
-
-		$logo_url = ( esc_url(ploption('pagelines_custom_logo_url', $oset) ) ) ? esc_url(ploption('pagelines_custom_logo_url', $oset) ) : home_url();
+		$logo_url = ploption('pagelines_custom_logo_url', $oset);
+		$logo_url = $logo_url ? esc_url($logo_url) : esc_url(home_url());
 
 		$site_logo = sprintf(
 			'<a class="plbrand mainlogo-link" href="%s" title="%s"><img class="mainlogo-img" src="%s" alt="%s" /></a>',
