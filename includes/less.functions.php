@@ -352,7 +352,7 @@ function pl_hash_strip( $color ){
 
 function pl_check_color_hash( $color ) {
 
-	if ( preg_match( '/^#?([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$/', $color ) )
+	if ( preg_match( '/^#?([A-Fa-f0-9]{6}|[A-Fa-f0-9]{3})$/', (string)$color ) )
 		return true;
 	else
 		return false;
