@@ -39,6 +39,7 @@ pagelines_register_hook('pagelines_before_html'); // Hook
 echo pl_source_comment('Start >> HTML Body', 1); ?>
 <body <?php body_class( pagelines_body_classes() ); ?>>
 <?php
+wp_body_open();
 pagelines_register_hook('pagelines_before_site'); // Hook
 
 if(has_action('override_pagelines_body_output')):
