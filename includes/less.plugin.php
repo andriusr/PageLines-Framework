@@ -38,6 +38,7 @@
  * handling things like indentation.
  */
 if( ! class_exists( 'plessc' ) ) {
+#[\AllowDynamicProperties]
 	class plessc {
 	static public $VERSION = "v0.3.9";
 	static protected $TRUE = array("keyword", "true");
@@ -1336,7 +1337,7 @@ if( ! class_exists( 'plessc' ) ) {
 				$width = strlen($colorStr) == 3 ? 16 : 256;
 
 				for ($i = 3; $i > 0; $i--) { // 3 2 1
-					$t = $num % $width;
+					$t = round($num,0) % $width;
 					$num /= $width;
 
 					$c[$i] = $t * (256/$width) + $t * floor(16/$width);
@@ -3229,7 +3230,7 @@ class plessc_parser {
 	protected function peek($regex, &$out = null, $from=null) {
 		if (is_null($from)) $from = $this->count;
 		$r = '/'.$regex.'/Ais';
-		$result = preg_match($r, $this->buffer, $out, null, $from);
+		$result = preg_match($r, $this->buffer, $out, 0, $from);
 
 		return $result;
 	}
@@ -3358,6 +3359,7 @@ class plessc_parser {
 }
 }
 if ( ! class_exists( 'plessc_formatter_classic' ) ) {
+#[\AllowDynamicProperties]
 class plessc_formatter_classic {
 	public $indentChar = "  ";
 
