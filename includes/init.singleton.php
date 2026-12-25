@@ -27,7 +27,7 @@ $GLOBALS['pl_active_integrations'] = get_option(PAGELINES_INTEGRATIONS);
  */
 $GLOBALS['metapanel_options'] =  new PageLinesMetaPanel( array('global' => true) );
 $GLOBALS['profile_panel_options'] =  new ProfileEngine( );
-$GLOBALS['global_meta_options'] = get_global_meta_options();
+$GLOBALS['global_meta_options'] = array();
 
 /**
  * PageLines Section Factory Object (Singleton)

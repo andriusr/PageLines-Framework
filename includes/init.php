@@ -233,17 +233,10 @@ if ( ploption( 'enable_debug' ) )
  */
 $load_sections = new PageLinesRegister();
 $load_sections->pagelines_register_sections();
-$load_sections->register_sidebars();
-
 pagelines_register_hook('pagelines_setup'); // Hook
-
-load_section_persistent(); // Load persistent section functions (e.g. custom post types)
 
 if(is_admin())
 	load_section_admin(); // Load admin only functions from sections
-
-do_global_meta_options(); // Load the global meta settings tab
-
 
 /**
  * Build Version

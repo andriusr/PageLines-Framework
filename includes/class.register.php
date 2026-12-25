@@ -13,7 +13,19 @@ class PageLinesRegister {
 	function __construct() {
 		$this->username = get_pagelines_credentials( 'user' );
 		$this->password = get_pagelines_credentials( 'pass' );
+		$this->setup_hooks();
 	}
+
+/* Setup sequence of registering and loading variuos componets at the right time */	
+	function setup_hooks () {
+		add_action ('init', array ($this, 'register_sidebars'), 9);
+		add_action('init', 'load_section_persistent', 9);
+		add_action('init', 'get_global_meta_options', 13);
+		add_action ('init', 'do_global_meta_options', 14);
+	}
+
+
+
 	/**
 	 *  Scans THEMEDIR/sections recursively for section files and auto loads them.
 	 *  Child section folder also scanned if found and dependencies resolved.
@@ -61,7 +73,7 @@ class PageLinesRegister {
 		* If not populate array and prime cache
 		*/
 		if ( ! $sections = get_transient( 'pagelines_sections_cache' ) ) {
-
+			$sections = array();
 			foreach ( $section_dirs as $type => $dir ) {
 				$sections[$type] = $this->pagelines_getsections( $dir, $type );
 			}
