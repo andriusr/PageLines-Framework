@@ -773,7 +773,7 @@ function pagelines_settings_menu_link(  ){
 		$wp_admin_bar->add_menu( array( 'id' => 'special_settings', 'title' => __('Edit Meta', 'pagelines'), 'href' => $spurl ) );
 	}
 
-	if ( is_pl_debug() && ! is_admin() ) {
+	if (! is_admin() ) {
 
 		$wp_admin_bar->add_menu(
 			array(
