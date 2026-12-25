@@ -1337,7 +1337,7 @@ if( ! class_exists( 'plessc' ) ) {
 				$width = strlen($colorStr) == 3 ? 16 : 256;
 
 				for ($i = 3; $i > 0; $i--) { // 3 2 1
-					$t = round($num,0) % $width;
+					$t = (int)$num % $width;
 					$num /= $width;
 
 					$c[$i] = $t * (256/$width) + $t * floor(16/$width);
