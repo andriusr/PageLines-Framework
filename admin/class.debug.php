@@ -271,9 +271,8 @@ class PageLinesDebug {
 	}
 //-------- END OF CLASS --------//
 }
-
+//TODO: Add functions to configure debug messages
 define('PL_DEBUG', 1);
-define('PL_DEBUG_FILE', get_template_directory().'/pagelines.log');
 
 if ( ! is_admin() ) {
 	if( isset( $_GET['pldebug'] ) )

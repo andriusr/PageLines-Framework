@@ -74,8 +74,8 @@ define('PL_ACCOUNT_URL', 'admin.php?page='.PL_MAIN_DASH.'&rand='.rand().'#Your_A
 define('PL_ADMIN_STORE_URL', 'admin.php?page='.PL_ADMIN_STORE_SLUG);
 define('PL_TEMPLATE_SETUP_URL', 'admin.php?page=pagelines_templates');
 define('PL_SPECIAL_OPTS_URL', 'admin.php?page=pagelines_special');
-
-
+//Debug file path
+define('PL_DEBUG_FILE', get_template_directory().'/pagelines.log');
 
 /**
  * Define theme path constants
