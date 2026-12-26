@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PageLines\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-19 18:10+0000\n"
+"POT-Creation-Date: 2026-12-26 16:15+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: \n"
@@ -35,7 +35,7 @@ msgid ""
 "*/"
 msgstr ""
 
-#: includes/library.templates.php:639
+#: includes/library.templates.php:611
 msgid "&larr; Previous Entries"
 msgstr ""
 
@@ -47,7 +47,7 @@ msgid ""
 "the banner will attempt to vertically align the text for you."
 msgstr ""
 
-#: includes/class.template.php:1170
+#: includes/class.template.php:1166
 msgid "1"
 msgstr ""
 
@@ -55,19 +55,19 @@ msgstr ""
 msgid "1. Select Template Area"
 msgstr ""
 
-#: includes/class.template.php:1175
+#: includes/class.template.php:1171
 msgid "2"
 msgstr ""
 
-#: includes/class.template.php:1180
+#: includes/class.template.php:1176
 msgid "3"
 msgstr ""
 
-#: includes/class.template.php:1185
+#: includes/class.template.php:1181
 msgid "4"
 msgstr ""
 
-#: includes/class.template.php:1235
+#: includes/class.template.php:1231
 msgid "404 Error"
 msgstr ""
 
@@ -79,7 +79,7 @@ msgstr ""
 msgid "404!"
 msgstr ""
 
-#: includes/class.template.php:1190
+#: includes/class.template.php:1186
 msgid "5"
 msgstr ""
 
@@ -107,7 +107,7 @@ msgstr ""
 msgid "<div class='pagination'><span class='desc'>pages:</span><ul>"
 msgstr ""
 
-#: admin/class.extend.php:1213 includes/class.register.php:363
+#: admin/class.extend.php:1213 includes/class.register.php:375
 msgid "<h2>Unable to fetch from API</h2>"
 msgstr ""
 
@@ -340,7 +340,7 @@ msgid ""
 "<strong>Supersize</strong> The Background Image (Fixed Width Mode Required)"
 msgstr ""
 
-#: includes/library.templates.php:674
+#: includes/library.templates.php:646
 #, php-format
 msgid ""
 "<ul class='inline-list'>Please select a nav menu for this area in the <a "
@@ -351,7 +351,7 @@ msgstr ""
 msgid "[Continue Reading...]"
 msgstr ""
 
-#: includes/class.register.php:306
+#: includes/class.register.php:318
 msgid ""
 "A 3rd widgetized sidebar for the theme that can be used in standard sidebar "
 "templates."
@@ -391,7 +391,7 @@ msgid ""
 "A sidebar widget that shows your most recent blog posts and their thumbs."
 msgstr ""
 
-#: includes/class.register.php:310
+#: includes/class.register.php:322
 msgid "A universal widgetized sidebar"
 msgstr ""
 
@@ -411,7 +411,7 @@ msgstr ""
 msgid "Activate"
 msgstr ""
 
-#: sections/navbar/section.php:122
+#: sections/navbar/section.php:123
 msgid "Activate dropdowns on hover."
 msgstr ""
 
@@ -423,7 +423,7 @@ msgstr ""
 msgid "Active Plus account."
 msgstr ""
 
-#: includes/config.options.php:917
+#: includes/config.options.php:908
 msgid ""
 "Add a class of 'prettyprint' to code or pre tags, or optionally use the "
 "[pl_codebox] shortcode. Wrap the codebox shortcode using [pl_raw] if "
@@ -442,7 +442,7 @@ msgstr ""
 msgid "Add a quick statement for users who want to know more..."
 msgstr ""
 
-#: includes/config.options.php:943
+#: includes/config.options.php:934
 msgid "Add a special body class to this install of PageLines"
 msgstr ""
 
@@ -496,7 +496,7 @@ msgstr ""
 msgid "Add social network profile icons to your header"
 msgstr ""
 
-#: sections/navbar/section.php:148
+#: sections/navbar/section.php:149
 msgid ""
 "Add text to the NavBar to serve as a title, but only displayed on small "
 "screens."
@@ -538,11 +538,11 @@ msgstr ""
 msgid "Adds a shadow on the fixed width content area for a little style"
 msgstr ""
 
-#: includes/config.options.php:916
+#: includes/config.options.php:907
 msgid "Adds pretty syntax highlighting for code."
 msgstr ""
 
-#: includes/config.options.php:970 includes/config.options.php:986
+#: includes/config.options.php:979 includes/config.options.php:995
 msgid "Administrator"
 msgstr ""
 
@@ -597,19 +597,19 @@ msgstr ""
 msgid "Animate Slideshow Automatically?"
 msgstr ""
 
-#: includes/config.options.php:1038
+#: includes/config.options.php:1047
 msgid "Any footer scripts including Google Analytics"
 msgstr ""
 
-#: sections/navbar/section.php:46 sections/navbar/section.php:55
+#: sections/navbar/section.php:47 sections/navbar/section.php:56
 msgid "Applies a fixed navigation bar to the top of your site"
 msgstr ""
 
-#: sections/navbar/section.php:147
+#: sections/navbar/section.php:148
 msgid "Applies text to NavBar on small screens. Not available on Fixed NavBar"
 msgstr ""
 
-#: includes/class.template.php:1211
+#: includes/class.template.php:1207
 msgid "Archive"
 msgstr ""
 
@@ -655,12 +655,12 @@ msgstr ""
 msgid "Aspect Mode - Ratio (Width/Height - 16:9 would be 1.777)"
 msgstr ""
 
-#: includes/config.options.php:1046 includes/config.options.php:1047
+#: includes/config.options.php:1055 includes/config.options.php:1056
 msgid "Asynchronous Analytics"
 msgstr ""
 
-#: includes/class.template.php:1229 includes/config.options.php:972
-#: includes/config.options.php:988 sections/postauthor/section.php:39
+#: includes/class.template.php:1225 includes/config.options.php:981
+#: includes/config.options.php:997 sections/postauthor/section.php:39
 msgid "Author"
 msgstr ""
 
@@ -777,11 +777,11 @@ msgstr ""
 msgid "Black Text - No Feature Background - No Overlay"
 msgstr ""
 
-#: sections/navbar/section.php:69 sections/navbar/section.php:81
+#: sections/navbar/section.php:70 sections/navbar/section.php:82
 msgid "Black Transparent (Default)"
 msgstr ""
 
-#: includes/class.template.php:1200
+#: includes/class.template.php:1196
 msgid "Blog"
 msgstr ""
 
@@ -797,7 +797,7 @@ msgstr ""
 msgid "Blog Page"
 msgstr ""
 
-#: includes/class.template.php:1195
+#: includes/class.template.php:1191
 msgid "Blog Post"
 msgstr ""
 
@@ -805,7 +805,7 @@ msgstr ""
 msgid "Blog Post Layout Mode"
 msgstr ""
 
-#: sections/navbar/section.php:70 sections/navbar/section.php:82
+#: sections/navbar/section.php:71 sections/navbar/section.php:83
 msgid "Blue"
 msgstr ""
 
@@ -881,7 +881,7 @@ msgstr ""
 msgid "By"
 msgstr ""
 
-#: admin/class.options.metapanel.php:813 includes/config.options.php:223
+#: admin/class.options.metapanel.php:814 includes/config.options.php:223
 msgid ""
 "By default PageLines accommodates mobile devices resolution and shows a "
 "mobile optimized view. Check this option to make it so users see your full "
@@ -921,7 +921,7 @@ msgstr ""
 msgid "Categories"
 msgstr ""
 
-#: includes/class.template.php:1217
+#: includes/class.template.php:1213
 msgid "Category"
 msgstr ""
 
@@ -938,7 +938,7 @@ msgstr ""
 msgid "CForms"
 msgstr ""
 
-#: includes/config.options.php:924
+#: includes/config.options.php:915
 msgid "Change a your PageLines footer link to a PageLines affiliate link"
 msgstr ""
 
@@ -960,7 +960,7 @@ msgid ""
 "YouTube."
 msgstr ""
 
-#: includes/config.options.php:934
+#: includes/config.options.php:925
 msgid ""
 "Check this option if you are having problems with AJAX saving. For example, "
 "if design control or typography options aren't working"
@@ -972,7 +972,7 @@ msgid ""
 "fixed width mode."
 msgstr ""
 
-#: includes/config.options.php:933
+#: includes/config.options.php:924
 msgid "Check to disable AJAX saving"
 msgstr ""
 
@@ -990,7 +990,7 @@ msgstr ""
 msgid "Checking this option will create shadows for the drop down menus"
 msgstr ""
 
-#: sections/masthead/section.php:150
+#: sections/masthead/section.php:154
 msgid "Choose a WordPress menu to display (optional)"
 msgstr ""
 
@@ -1055,6 +1055,10 @@ msgstr ""
 msgid "Comments are closed."
 msgstr ""
 
+#: includes/config.options.php:953
+msgid "Configuration"
+msgstr ""
+
 #: includes/config.options.php:785
 msgid "Configure Clip Metabar"
 msgstr ""
@@ -1063,7 +1067,7 @@ msgstr ""
 msgid "Configure Full Width Post Metabar"
 msgstr ""
 
-#: sections/navbar/section.php:138
+#: sections/navbar/section.php:139
 msgid "Configure Options for NavBars"
 msgstr ""
 
@@ -1115,7 +1119,7 @@ msgstr ""
 msgid "Content Background (Optional)"
 msgstr ""
 
-#: includes/class.register.php:318
+#: includes/class.register.php:330
 msgid "Content Sidebar"
 msgstr ""
 
@@ -1127,7 +1131,7 @@ msgstr ""
 msgid "Continue Reading Link Text"
 msgstr ""
 
-#: includes/config.options.php:973 includes/config.options.php:989
+#: includes/config.options.php:982 includes/config.options.php:998
 msgid "Contributor"
 msgstr ""
 
@@ -1143,11 +1147,11 @@ msgstr ""
 msgid "Control the number of columns per row in your footer columns section"
 msgstr ""
 
-#: sections/navbar/section.php:140
+#: sections/navbar/section.php:141
 msgid "Control various appearance options for the NavBars"
 msgstr ""
 
-#: admin/class.options.metapanel.php:795
+#: admin/class.options.metapanel.php:796
 msgid "Control which sections appear on this specific page"
 msgstr ""
 
@@ -1194,7 +1198,7 @@ msgstr ""
 msgid "CSS elements for font replacement"
 msgstr ""
 
-#: includes/config.options.php:1016
+#: includes/config.options.php:1025
 msgid "CSS/LESS Rules"
 msgstr ""
 
@@ -1219,7 +1223,7 @@ msgstr ""
 msgid "Cufon: Replacement Font File URL"
 msgstr ""
 
-#: includes/config.options.php:942
+#: includes/config.options.php:933
 msgid "Current Install Class"
 msgstr ""
 
@@ -1235,7 +1239,7 @@ msgstr ""
 msgid "Custom Code"
 msgstr ""
 
-#: includes/config.options.php:1017
+#: includes/config.options.php:1026
 msgid "Custom CSS / LESS"
 msgstr ""
 
@@ -1248,7 +1252,7 @@ msgid "Custom Logo"
 msgstr ""
 
 #: admin/actions.options.php:29 admin/t.dashboard.php:92
-#: includes/library.templates.php:785
+#: includes/library.templates.php:757
 msgid "Dashboard"
 msgstr ""
 
@@ -1265,7 +1269,7 @@ msgid "Deactivating"
 msgstr ""
 
 #: admin/actions.admin.php:300 admin/actions.admin.php:319
-#: includes/class.template.php:1165
+#: includes/class.template.php:1161
 msgid "Default"
 msgstr ""
 
@@ -1308,19 +1312,19 @@ msgid ""
 " Yet"
 msgstr ""
 
-#: includes/config.options.php:932
+#: includes/config.options.php:923
 msgid "Disable AJAX Saving"
 msgstr ""
 
-#: includes/config.options.php:931
+#: includes/config.options.php:922
 msgid "Disable AJAX Saving?"
 msgstr ""
 
-#: admin/class.options.metapanel.php:810 includes/config.options.php:220
+#: admin/class.options.metapanel.php:811 includes/config.options.php:220
 msgid "Disable Mobile Optimized View"
 msgstr ""
 
-#: admin/class.options.metapanel.php:811 includes/config.options.php:221
+#: admin/class.options.metapanel.php:812 includes/config.options.php:221
 msgid "Disable Mobile View"
 msgstr ""
 
@@ -1340,7 +1344,7 @@ msgstr ""
 msgid "Displayed Carousel Items"
 msgstr ""
 
-#: includes/class.register.php:319
+#: includes/class.register.php:331
 msgid ""
 "Displays a widgetized sidebar inside the main content area. Set it up in the "
 "widgets panel."
@@ -1386,7 +1390,7 @@ msgstr ""
 msgid "Drag & Drop"
 msgstr ""
 
-#: includes/library.templates.php:788
+#: includes/library.templates.php:760
 msgid "Drag &amp; Drop"
 msgstr ""
 
@@ -1432,12 +1436,16 @@ msgstr ""
 msgid "Edit "
 msgstr ""
 
-#: includes/library.templates.php:801
+#: includes/library.templates.php:773
 msgid "Edit Meta"
 msgstr ""
 
-#: includes/config.options.php:971 includes/config.options.php:987
+#: includes/config.options.php:980 includes/config.options.php:996
 msgid "Editor"
+msgstr ""
+
+#: includes/config.options.php:959
+msgid "Enable and configure debug information"
 msgstr ""
 
 #: includes/config.options.php:594
@@ -1448,7 +1456,7 @@ msgstr ""
 msgid "Enable Arrows on Drop Down Menu?"
 msgstr ""
 
-#: includes/config.options.php:914
+#: includes/config.options.php:905
 msgid "Enable Code Prettify?"
 msgstr ""
 
@@ -1456,12 +1464,8 @@ msgstr ""
 msgid "Enable Content Shadow (Fixed Width Mode Only)"
 msgstr ""
 
-#: includes/config.options.php:960
+#: includes/config.options.php:969
 msgid "Enable CSS minification?"
-msgstr ""
-
-#: includes/config.options.php:950
-msgid "Enable debug?"
 msgstr ""
 
 #: includes/config.options.php:574
@@ -1476,7 +1480,7 @@ msgstr ""
 msgid "Enable Feature Metapanel on Posts?"
 msgstr ""
 
-#: sections/navbar/section.php:44 sections/navbar/section.php:45
+#: sections/navbar/section.php:45 sections/navbar/section.php:46
 msgid "Enable Fixed Navigation Bar"
 msgstr ""
 
@@ -1492,7 +1496,7 @@ msgstr ""
 msgid "Enable universal drop down navigation"
 msgstr ""
 
-#: includes/config.options.php:1063
+#: includes/config.options.php:1072
 msgid ""
 "Enter CSS Rules to change the style of your site.<br/><br/> A lot can be "
 "accomplished by simply changing the default styles of the <strong>"
@@ -1508,7 +1512,7 @@ msgstr ""
 msgid "Enter Feature Link URL"
 msgstr ""
 
-#: includes/config.options.php:922
+#: includes/config.options.php:913
 msgid "Enter Partner Link"
 msgstr ""
 
@@ -1516,7 +1520,7 @@ msgstr ""
 msgid "Enter text for More links on linked box elements for this page."
 msgstr ""
 
-#: sections/masthead/section.php:156
+#: sections/masthead/section.php:160
 msgid "Enter text to be shown on Masthead (optional)"
 msgstr ""
 
@@ -1555,13 +1559,13 @@ msgstr ""
 msgid "Enter the options for the Hero button"
 msgstr ""
 
-#: sections/masthead/section.php:82 sections/masthead/section.php:117
+#: sections/masthead/section.php:86 sections/masthead/section.php:121
 msgid ""
 "Enter the options for the masthead button. If no options are specified, no "
 "button will be shown."
 msgstr ""
 
-#: sections/masthead/section.php:45
+#: sections/masthead/section.php:49
 msgid ""
 "Enter the options for the masthead splash image. If no options are specified,"
 " no image will be shown."
@@ -1620,6 +1624,10 @@ msgstr ""
 
 #: admin/actions.options.php:502
 msgid "Extension problem found"
+msgstr ""
+
+#: includes/config.options.php:957
+msgid "Extensions"
 msgstr ""
 
 #: includes/config.options.php:831
@@ -1734,27 +1742,27 @@ msgstr ""
 msgid "Fixed"
 msgstr ""
 
-#: sections/navbar/section.php:126
+#: sections/navbar/section.php:127
 msgid "Fixed NavBar - Align Menu Right? (Defaults Left)"
 msgstr ""
 
-#: sections/navbar/section.php:129
+#: sections/navbar/section.php:130
 msgid "Fixed NavBar - Hide Searchform?"
 msgstr ""
 
-#: sections/navbar/section.php:54
+#: sections/navbar/section.php:55
 msgid "Fixed NavBar - NavBar Logo"
 msgstr ""
 
-#: sections/navbar/section.php:102
+#: sections/navbar/section.php:103
 msgid "Fixed NavBar - Select Menu"
 msgstr ""
 
-#: sections/navbar/section.php:67
+#: sections/navbar/section.php:68
 msgid "Fixed NavBar - Select Theme"
 msgstr ""
 
-#: sections/navbar/section.php:53
+#: sections/navbar/section.php:54
 msgid "Fixed NavBar Logo"
 msgstr ""
 
@@ -1770,7 +1778,7 @@ msgstr ""
 msgid "FlickrRSS Images"
 msgstr ""
 
-#: includes/library.templates.php:809
+#: includes/library.templates.php:781
 msgid "Flush LESS"
 msgstr ""
 
@@ -1794,7 +1802,7 @@ msgstr ""
 msgid "Footer"
 msgstr ""
 
-#: includes/config.options.php:1037
+#: includes/config.options.php:1046
 msgid "Footer Scripts &amp; Analytics"
 msgstr ""
 
@@ -1802,7 +1810,7 @@ msgstr ""
 msgid "Footer Text"
 msgstr ""
 
-#: includes/config.options.php:1036
+#: includes/config.options.php:1045
 msgid "Footerscripts Code or Analytics"
 msgstr ""
 
@@ -1879,7 +1887,7 @@ msgstr ""
 msgid "Full Width Posts (Magazine Layout Mode Only)"
 msgstr ""
 
-#: includes/class.register.php:314
+#: includes/class.register.php:326
 msgid "Full Width Sidebar"
 msgstr ""
 
@@ -1887,7 +1895,7 @@ msgstr ""
 msgid "Full-Width Sections"
 msgstr ""
 
-#: admin/class.options.metapanel.php:777 includes/config.options.php:233
+#: admin/class.options.metapanel.php:778 includes/config.options.php:233
 msgid "Fullwidth layout"
 msgstr ""
 
@@ -1903,7 +1911,7 @@ msgstr ""
 msgid "Get PageLines Plus"
 msgstr ""
 
-#: includes/class.sections.php:478
+#: includes/class.sections.php:479
 msgid "Getting Started"
 msgstr ""
 
@@ -1919,16 +1927,8 @@ msgstr ""
 msgid "Go"
 msgstr ""
 
-#: includes/config.options.php:907
-msgid "Google IE Compatibility Fix"
-msgstr ""
-
-#: includes/config.options.php:915
+#: includes/config.options.php:906
 msgid "Google Prettify Code"
-msgstr ""
-
-#: includes/actions.site.php:82
-msgid "Google Profile URL"
 msgstr ""
 
 #: includes/config.options.php:836
@@ -1953,11 +1953,11 @@ msgstr ""
 msgid "Header and Footer"
 msgstr ""
 
-#: includes/config.options.php:1028
+#: includes/config.options.php:1037
 msgid "Header Scripts"
 msgstr ""
 
-#: includes/config.options.php:1027
+#: includes/config.options.php:1036
 msgid "Headerscripts Code"
 msgstr ""
 
@@ -1973,7 +1973,7 @@ msgstr ""
 msgid "Hide search field?"
 msgstr ""
 
-#: includes/class.sections.php:521
+#: includes/class.sections.php:522
 msgid "Hide Section Guide"
 msgstr ""
 
@@ -1985,11 +1985,11 @@ msgstr ""
 msgid "Hide This By Default"
 msgstr ""
 
-#: admin/class.options.engine.php:733 includes/class.sections.php:481
+#: admin/class.options.engine.php:733 includes/class.sections.php:482
 msgid "Hide This Overview"
 msgstr ""
 
-#: includes/library.templates.php:748
+#: includes/library.templates.php:720
 msgid "Home"
 msgstr ""
 
@@ -2009,7 +2009,7 @@ msgstr ""
 msgid "How should layout be handled?"
 msgstr ""
 
-#: includes/class.sections.php:479
+#: includes/class.sections.php:480
 msgid "How to use this section"
 msgstr ""
 
@@ -2024,7 +2024,7 @@ msgid ""
 "<br/><br/> This option can be overridden in individual box settings."
 msgstr ""
 
-#: includes/config.options.php:925
+#: includes/config.options.php:916
 msgid ""
 "If you are a <a target='_blank' href='http://www.pagelines.com'>PageLines "
 "Partner</a> enter your link here and the footer link will become a partner "
@@ -2108,27 +2108,19 @@ msgid ""
 "build a beautiful site in 10 minutes with PageLines"
 msgstr ""
 
-#: admin/class.options.panel.php:180 admin/class.options.metapanel.php:384
+#: admin/class.options.panel.php:180 admin/class.options.metapanel.php:385
 msgid "Inactive On Template"
-msgstr ""
-
-#: includes/config.options.php:908
-msgid "Include a Google JS script that fixes problems with IE"
-msgstr ""
-
-#: includes/config.options.php:906
-msgid "Include Google IE Compatibility Script?"
 msgstr ""
 
 #: sections/boxes/section.php:78
 msgid "Individual Box Options"
 msgstr ""
 
-#: admin/class.options.metapanel.php:784
+#: admin/class.options.metapanel.php:785
 msgid "Individual Page Content Layout"
 msgstr ""
 
-#: admin/class.options.metapanel.php:793
+#: admin/class.options.metapanel.php:794
 msgid "Individual Page Section Control"
 msgstr ""
 
@@ -2145,7 +2137,7 @@ msgstr ""
 msgid "Input full URL to your custom header or logo image"
 msgstr ""
 
-#: includes/config.options.php:1018
+#: includes/config.options.php:1027
 msgid ""
 "Insert custom CSS or LESS styling here. It will be stored in the DB and not "
 "overwritten. <br/>Note: The professional way to customize your site is using "
@@ -2164,7 +2156,7 @@ msgstr ""
 msgid "Install a section in .zip format"
 msgstr ""
 
-#: includes/config.options.php:941
+#: includes/config.options.php:932
 msgid "Install Class"
 msgstr ""
 
@@ -2250,11 +2242,15 @@ msgstr ""
 msgid "LESS Compile error!"
 msgstr ""
 
+#: includes/config.options.php:955
+msgid "LESS/CSS"
+msgstr ""
+
 #: admin/class.ui.typography.php:167
 msgid "Letter Spacing"
 msgstr ""
 
-#: sections/navbar/section.php:71 sections/navbar/section.php:83
+#: sections/navbar/section.php:72 sections/navbar/section.php:84
 msgid "Light Grey"
 msgstr ""
 
@@ -2312,21 +2308,25 @@ msgstr ""
 msgid "Make Feature HTML Full Width"
 msgstr ""
 
-#: admin/class.options.metapanel.php:812
+#: admin/class.options.metapanel.php:813
 msgid ""
 "Make it so mobile devices will see the full site, not the mobile optimized "
 "one."
 msgstr ""
 
-#: sections/masthead/section.php:81
+#: sections/masthead/section.php:85
 msgid "Masthead Action Button 1"
 msgstr ""
 
-#: sections/masthead/section.php:116
+#: sections/masthead/section.php:120
 msgid "Masthead Action Button 2"
 msgstr ""
 
-#: sections/masthead/section.php:44
+#: sections/masthead/section.php:22
+msgid "Masthead Section Navigation"
+msgstr ""
+
+#: sections/masthead/section.php:48
 msgid "Masthead Splash Options"
 msgstr ""
 
@@ -2362,7 +2362,7 @@ msgstr ""
 msgid "Media Library"
 msgstr ""
 
-#: includes/config.options.php:978 includes/config.options.php:992
+#: includes/config.options.php:987 includes/config.options.php:1001
 msgid ""
 "Members with a user level lower than the settings here will not be able to "
 "see the settings."
@@ -2380,15 +2380,15 @@ msgstr ""
 msgid "Middle sidebar in morefoot section."
 msgstr ""
 
-#: includes/config.options.php:961
+#: includes/config.options.php:970
 msgid "Minification"
 msgstr ""
 
-#: includes/config.options.php:991
+#: includes/config.options.php:1000
 msgid "Minimum user level for Custom Post Types ( banners, features etc )"
 msgstr ""
 
-#: includes/config.options.php:975
+#: includes/config.options.php:984
 msgid "Minimum user level for Post/Page Meta Settings"
 msgstr ""
 
@@ -2398,12 +2398,6 @@ msgstr ""
 
 #: sections/features/section.php:389
 msgid "More"
-msgstr ""
-
-#: includes/config.options.php:909
-msgid ""
-"More info on this can be found <a target='_blank' href='http://code.google."
-"com/p/ie7-js/'>here</a>."
 msgstr ""
 
 #: sections/boxes/section.php:241 sections/boxes/section.php:242
@@ -2422,7 +2416,7 @@ msgstr ""
 msgid "Morefoot"
 msgstr ""
 
-#: includes/class.template.php:1122
+#: includes/class.template.php:1120
 msgid "Morefoot Area"
 msgstr ""
 
@@ -2446,19 +2440,19 @@ msgstr ""
 msgid "NavBar"
 msgstr ""
 
-#: sections/navbar/section.php:139
+#: sections/navbar/section.php:140
 msgid "NavBar and Fixed NavBar Configuration Options"
 msgstr ""
 
-#: sections/navbar/section.php:110
+#: sections/navbar/section.php:111
 msgid "NavBar and Fixed NavBar Menu"
 msgstr ""
 
-#: sections/navbar/section.php:89
+#: sections/navbar/section.php:90
 msgid "NavBar and Fixed NavBar Theme"
 msgstr ""
 
-#: sections/navbar/section.php:145 sections/navbar/section.php:146
+#: sections/navbar/section.php:146 sections/navbar/section.php:147
 msgid "NavBar Title"
 msgstr ""
 
@@ -2481,7 +2475,7 @@ msgstr ""
 msgid "News/Blog RSS Icon"
 msgstr ""
 
-#: includes/library.templates.php:642
+#: includes/library.templates.php:614
 msgid "Next Entries &rarr;"
 msgstr ""
 
@@ -2589,11 +2583,11 @@ msgid_plural "%1$s Responses to %2$s"
 msgstr[0] ""
 msgstr[1] ""
 
-#: admin/class.options.metapanel.php:779 includes/config.options.php:235
+#: admin/class.options.metapanel.php:780 includes/config.options.php:235
 msgid "One sidebar on left"
 msgstr ""
 
-#: admin/class.options.metapanel.php:778 includes/config.options.php:234
+#: admin/class.options.metapanel.php:779 includes/config.options.php:234
 msgid "One sidebar on right"
 msgstr ""
 
@@ -2633,7 +2627,7 @@ msgstr ""
 msgid "or try a search?"
 msgstr ""
 
-#: sections/navbar/section.php:72 sections/navbar/section.php:84
+#: sections/navbar/section.php:73 sections/navbar/section.php:85
 msgid "Orange"
 msgstr ""
 
@@ -2641,7 +2635,7 @@ msgstr ""
 msgid "Other PageLines Resources"
 msgstr ""
 
-#: includes/library.templates.php:488
+#: includes/library.templates.php:484
 #, php-format
 msgid "Page %s"
 msgstr ""
@@ -2658,15 +2652,15 @@ msgstr ""
 msgid "Page Option Setup"
 msgstr ""
 
-#: admin/actions.options.php:33 includes/library.templates.php:787
+#: admin/actions.options.php:33 includes/library.templates.php:759
 msgid "Page Options"
 msgstr ""
 
-#: admin/class.options.metapanel.php:691
+#: admin/class.options.metapanel.php:692
 msgid "Page Setup"
 msgstr ""
 
-#: includes/class.template.php:1109
+#: includes/class.template.php:1107
 msgid "Page Templates"
 msgstr ""
 
@@ -2678,13 +2672,13 @@ msgstr ""
 msgid "Page Titles"
 msgstr ""
 
-#: includes/library.templates.php:525
+#: includes/library.templates.php:521
 #, php-format
 msgid "Page: %s"
 msgstr ""
 
 #. Name of the theme
-#: includes/library.templates.php:784
+#: includes/library.templates.php:756
 msgid "PageLines"
 msgstr ""
 
@@ -2692,7 +2686,7 @@ msgstr ""
 msgid "PageLines Account Sign In"
 msgstr ""
 
-#: includes/config.options.php:923
+#: includes/config.options.php:914
 msgid "PageLines Affiliate/Partner Link"
 msgstr ""
 
@@ -2700,7 +2694,7 @@ msgstr ""
 msgid "PageLines Dashboard"
 msgstr ""
 
-#: includes/config.options.php:951
+#: includes/config.options.php:960
 msgid "PageLines debug"
 msgstr ""
 
@@ -2734,10 +2728,6 @@ msgid ""
 "PageLines makes use of WordPress functionality to help you manage your site "
 "faster and better. Specifically, you'll be using WP menus and widgets so you "
 "may want to familiarize yourself with those interfaces as well."
-msgstr ""
-
-#: admin/class.options.metapanel.php:182
-msgid "PageLines Meta Settings"
 msgstr ""
 
 #: admin/class.options.engine.php:1410
@@ -2781,7 +2771,7 @@ msgstr ""
 msgid "Pinterest"
 msgstr ""
 
-#: includes/config.options.php:1048
+#: includes/config.options.php:1057
 msgid ""
 "Placeholder for Google asynchronous analytics. Goes just before <strong>&lt;"
 "/html&gt;</strong> tag"
@@ -2863,7 +2853,7 @@ msgstr ""
 msgid "Post Types Order"
 msgstr ""
 
-#: includes/config.options.php:976
+#: includes/config.options.php:985
 msgid "Post/Page Meta"
 msgstr ""
 
@@ -2894,7 +2884,7 @@ msgstr ""
 msgid "Primary Links"
 msgstr ""
 
-#: includes/class.register.php:297
+#: includes/class.register.php:309
 msgid "Primary Sidebar"
 msgstr ""
 
@@ -2926,7 +2916,7 @@ msgstr ""
 msgid "Random"
 msgstr ""
 
-#: sections/navbar/section.php:73 sections/navbar/section.php:85
+#: sections/navbar/section.php:74 sections/navbar/section.php:86
 msgid "Red"
 msgstr ""
 
@@ -2995,6 +2985,10 @@ msgstr ""
 msgid "Responsive with Pixel Width"
 msgstr ""
 
+#: sections/navbar/section.php:38
+msgid "Resposive&Sticky Navigation"
+msgstr ""
+
 #: admin/class.options.ui.php:214
 #, php-format
 msgid "Restore %s To Default"
@@ -3016,7 +3010,7 @@ msgstr ""
 msgid "Save"
 msgstr ""
 
-#: admin/class.options.metapanel.php:306
+#: admin/class.options.metapanel.php:307
 msgid "Save Meta Settings"
 msgstr ""
 
@@ -3028,7 +3022,7 @@ msgstr ""
 msgid "Save Profile Options"
 msgstr ""
 
-#: includes/config.options.php:1029
+#: includes/config.options.php:1038
 msgid "Scripts inserted directly before the end of the HTML &lt;head&gt; tag"
 msgstr ""
 
@@ -3040,7 +3034,7 @@ msgstr ""
 msgid "Scrolled Carousel Items"
 msgstr ""
 
-#: includes/library.templates.php:239 includes/class.template.php:1223
+#: includes/library.templates.php:239 includes/class.template.php:1219
 msgid "Search"
 msgstr ""
 
@@ -3057,7 +3051,7 @@ msgstr ""
 msgid "Search results for"
 msgstr ""
 
-#: includes/library.templates.php:521
+#: includes/library.templates.php:517
 #, php-format
 msgid "Search Results: %s"
 msgstr ""
@@ -3066,7 +3060,11 @@ msgstr ""
 msgid "Secondary Nav - Use Child Pages"
 msgstr ""
 
-#: includes/class.register.php:301
+#: sections/secondnav/section.php:25
+msgid "Secondary Navigation Menu"
+msgstr ""
+
+#: includes/class.register.php:313
 msgid "Secondary Sidebar"
 msgstr ""
 
@@ -3104,6 +3102,10 @@ msgstr ""
 
 #: admin/class.extend.ui.php:463
 msgid "Section zip file"
+msgstr ""
+
+#: includes/config.options.php:956
+msgid "Sections"
 msgstr ""
 
 #: admin/class.extend.ui.php:395
@@ -3186,7 +3188,7 @@ msgstr ""
 msgid "Select Number of Footer Columns"
 msgstr ""
 
-#: admin/class.options.metapanel.php:785
+#: admin/class.options.metapanel.php:786
 msgid "Select Page Layout"
 msgstr ""
 
@@ -3214,7 +3216,7 @@ msgstr ""
 msgid "Select the category (taxonomy) of Banner posts to show"
 msgstr ""
 
-#: sections/navbar/section.php:90
+#: sections/navbar/section.php:91
 msgid "Select the color and theme of the NavBar"
 msgstr ""
 
@@ -3222,7 +3224,7 @@ msgstr ""
 msgid "Select the default max number of banners."
 msgstr ""
 
-#: admin/class.options.metapanel.php:787
+#: admin/class.options.metapanel.php:788
 msgid "Select the layout that will be used on this page"
 msgstr ""
 
@@ -3245,7 +3247,7 @@ msgstr ""
 msgid "Select the width of the image and text areas"
 msgstr ""
 
-#: sections/navbar/section.php:111
+#: sections/navbar/section.php:112
 msgid "Select the WordPress Menu for the NavBar(s)"
 msgstr ""
 
@@ -3311,11 +3313,11 @@ msgstr ""
 msgid "Set highlight page options to activate."
 msgstr ""
 
-#: sections/masthead/section.php:268
+#: sections/masthead/section.php:273
 msgid "Set Masthead page options to activate."
 msgstr ""
 
-#: includes/class.sections.php:808
+#: includes/class.sections.php:809
 msgid "Set Meta"
 msgstr ""
 
@@ -3355,7 +3357,7 @@ msgstr ""
 msgid "Set Up Your Extensions"
 msgstr ""
 
-#: includes/config.options.php:977
+#: includes/config.options.php:986
 msgid "Set userlevels for the different settings pages. "
 msgstr ""
 
@@ -3400,7 +3402,7 @@ msgstr ""
 msgid "Show a logo in the footer"
 msgstr ""
 
-#: includes/config.options.php:952
+#: includes/config.options.php:961
 msgid "Show detailed settings information"
 msgstr ""
 
@@ -3418,7 +3420,7 @@ msgid ""
 "feature slider."
 msgstr ""
 
-#: includes/class.register.php:315
+#: includes/class.register.php:327
 msgid "Shows full width widgetized sidebar."
 msgstr ""
 
@@ -3427,15 +3429,15 @@ msgid ""
 "Shows pictures from your Flickr Account (Widget &amp; Carousel Section)."
 msgstr ""
 
-#: admin/class.ui.templates.php:654 includes/class.template.php:1130
+#: admin/class.ui.templates.php:654 includes/class.template.php:1128
 msgid "Sidebar 1"
 msgstr ""
 
-#: admin/class.ui.templates.php:660 includes/class.template.php:1137
+#: admin/class.ui.templates.php:660 includes/class.template.php:1135
 msgid "Sidebar 2"
 msgstr ""
 
-#: includes/class.template.php:1144
+#: includes/class.template.php:1142
 msgid "Sidebar Wrap"
 msgstr ""
 
@@ -3463,15 +3465,15 @@ msgstr ""
 msgid "Site Design Mode"
 msgstr ""
 
-#: includes/class.template.php:1102
+#: includes/class.template.php:1100
 msgid "Site Footer"
 msgstr ""
 
-#: includes/class.template.php:1095
+#: includes/class.template.php:1093
 msgid "Site Header"
 msgstr ""
 
-#: admin/actions.options.php:31 includes/library.templates.php:786
+#: admin/actions.options.php:31 includes/library.templates.php:758
 msgid "Site Options"
 msgstr ""
 
@@ -3479,7 +3481,7 @@ msgstr ""
 msgid "Site-Wide Vs. Page-by-Page Options"
 msgstr ""
 
-#: admin/class.options.metapanel.php:386
+#: admin/class.options.metapanel.php:387
 msgid "Sitewide Defaults"
 msgstr ""
 
@@ -3561,23 +3563,23 @@ msgstr ""
 msgid "Squares or Dots"
 msgstr ""
 
-#: sections/navbar/section.php:132
+#: sections/navbar/section.php:133
 msgid "Standard NavBar - Align Menu Right? (Defaults Left)"
 msgstr ""
 
-#: sections/navbar/section.php:135
+#: sections/navbar/section.php:136
 msgid "Standard NavBar - Hide Searchform?"
 msgstr ""
 
-#: sections/navbar/section.php:107
+#: sections/navbar/section.php:108
 msgid "Standard NavBar - Select Menu"
 msgstr ""
 
-#: sections/navbar/section.php:79
+#: sections/navbar/section.php:80
 msgid "Standard NavBar - Select Theme"
 msgstr ""
 
-#: sections/masthead/section.php:226 sections/callout/section.php:124
+#: sections/masthead/section.php:230 sections/callout/section.php:124
 msgid "Start Here"
 msgstr ""
 
@@ -3599,7 +3601,7 @@ msgid ""
 "care of it!"
 msgstr ""
 
-#: includes/config.options.php:962
+#: includes/config.options.php:971
 msgid "Strips whitespace from compiled CSS."
 msgstr ""
 
@@ -3629,7 +3631,7 @@ msgstr ""
 msgid "Successfully uploaded your %s"
 msgstr ""
 
-#: includes/class.template.php:1205
+#: includes/class.template.php:1201
 msgid "Tag"
 msgstr ""
 
@@ -3684,15 +3686,19 @@ msgstr ""
 msgid "Template | 5"
 msgstr ""
 
-#: includes/library.templates.php:794
+#: includes/library.templates.php:766
 msgid "Template: "
+msgstr ""
+
+#: includes/config.options.php:954
+msgid "Templates"
 msgstr ""
 
 #: includes/config.options.php:692
 msgid "Terms line in footer:"
 msgstr ""
 
-#: includes/class.register.php:305
+#: includes/class.register.php:317
 msgid "Tertiary Sidebar"
 msgstr ""
 
@@ -3700,7 +3706,7 @@ msgstr ""
 msgid "Text"
 msgstr ""
 
-#: includes/class.template.php:1116
+#: includes/class.template.php:1114
 msgid "Text Content Area"
 msgstr ""
 
@@ -3782,7 +3788,7 @@ msgstr ""
 msgid "The main layout colors for your site"
 msgstr ""
 
-#: includes/class.register.php:298
+#: includes/class.register.php:310
 msgid "The main widgetized sidebar."
 msgstr ""
 
@@ -3790,13 +3796,13 @@ msgstr ""
 msgid "The media that the feature will use"
 msgstr ""
 
-#: sections/navbar/section.php:91
+#: sections/navbar/section.php:92
 msgid ""
 "The NavBar comes with several color options. Select one to automatically "
 "configure."
 msgstr ""
 
-#: sections/navbar/section.php:112
+#: sections/navbar/section.php:113
 msgid "The NavBar uses WordPress menus. Select one for use."
 msgstr ""
 
@@ -3819,7 +3825,7 @@ msgid ""
 "website."
 msgstr ""
 
-#: includes/class.register.php:302
+#: includes/class.register.php:314
 msgid "The secondary widgetized sidebar for the theme."
 msgstr ""
 
@@ -3905,7 +3911,7 @@ msgid ""
 "is approximately <strong>80px</strong> in height."
 msgstr ""
 
-#: includes/config.options.php:953
+#: includes/config.options.php:962
 #, php-format
 msgid "This information can be useful in the forums if you have a problem. %s"
 msgstr ""
@@ -4064,15 +4070,15 @@ msgstr ""
 msgid "Twitter Integration"
 msgstr ""
 
-#: admin/class.options.metapanel.php:781 includes/config.options.php:237
+#: admin/class.options.metapanel.php:782 includes/config.options.php:237
 msgid "Two sidebars on left"
 msgstr ""
 
-#: admin/class.options.metapanel.php:780 includes/config.options.php:236
+#: admin/class.options.metapanel.php:781 includes/config.options.php:236
 msgid "Two sidebars on right"
 msgstr ""
 
-#: admin/class.options.metapanel.php:782 includes/config.options.php:238
+#: admin/class.options.metapanel.php:783 includes/config.options.php:238
 msgid "Two sidebars, one on each side"
 msgstr ""
 
@@ -4123,7 +4129,7 @@ msgstr ""
 msgid "Typography - Text Headers"
 msgstr ""
 
-#: includes/class.register.php:309
+#: includes/class.register.php:321
 msgid "Universal Sidebar"
 msgstr ""
 
@@ -4294,13 +4300,13 @@ msgstr ""
 msgid "Use this button to restore these settings to default."
 msgstr ""
 
-#: sections/navbar/section.php:47
+#: sections/navbar/section.php:48
 msgid ""
 "Use this feature to add the NavBar section as a fixed navigation bar on the "
 "top of your site."
 msgstr ""
 
-#: sections/navbar/section.php:56
+#: sections/navbar/section.php:57
 msgid ""
 "Use this feature to add the NavBar section as a fixed navigation bar on the "
 "top of your site.<br/><br/><strong>Notes:</strong> <br/>1. Only visible in "
@@ -4311,7 +4317,7 @@ msgstr ""
 msgid "Use this form to upload PageLines settings from another install."
 msgstr ""
 
-#: includes/config.options.php:944
+#: includes/config.options.php:935
 msgid ""
 "Use this option to add a class to the &gt;body&lt; element of the website. "
 "This can be useful when using the same child theme on several installations "
@@ -4404,7 +4410,7 @@ msgstr ""
 msgid "View "
 msgstr ""
 
-#: includes/config.options.php:1020
+#: includes/config.options.php:1029
 msgid "View Customization Documentation"
 msgstr ""
 
@@ -4592,6 +4598,6 @@ msgstr ""
 msgid "Your YouTube Profile URL"
 msgstr ""
 
-#: includes/library.templates.php:509
+#: includes/library.templates.php:505
 msgid "|"
 msgstr ""
