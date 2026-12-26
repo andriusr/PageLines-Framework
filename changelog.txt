@@ -1,8 +1,15 @@
 ********************************************************
 
-  PageLines Framework Release Notes:
+  PageLines Theme Release Notes:
 
 ********************************************************
+Version 2.5.1
+
+* Fixed compatibility with PHP8 and WP7.2
+* Removed callbacks to non-existant services on pagelines.com
+* Fixed deprecated warnings coming from PHP engine.
+* Removed most of "Required" warnings from Theme Check plugin. Unfortunately, not possible to make theme fully compiliant: some functionality needs to be moved to dedicated plugin.
+* Added debugging levels to make debugging easier.
 
 Version 2.5.0 (final)
 
