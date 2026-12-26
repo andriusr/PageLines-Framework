@@ -179,7 +179,8 @@ class PageLinesMetaPanel {
 	*/
 	function get_the_title(){
 			global $post;
-			$this->base_name = __( 'PageLines Meta Settings', 'pagelines' );
+//			$this->base_name = __( 'PageLines Meta Settings', 'pagelines' ); //This translation is executed too early and cause deprecated notice in the log;  should be translated after init hook
+			$this->base_name = 'PageLines Meta Settings';
 			$name = $this->base_name;
 			return $name;
 	}
@@ -814,6 +815,6 @@ function get_global_meta_options(){
 		),
 
 	);
-
-	return apply_filters('global_meta_options', $opts);
+	$opts = apply_filters('global_meta_options', $opts);
+	$GLOBALS['global_meta_options'] = array_merge($GLOBALS['global_meta_options'], $opts);
 }
