@@ -118,7 +118,6 @@ class PageLinesLess {
 		$less .= PageLinesLess::load_less_file( 'variables' );
 		$less .= PageLinesLess::load_less_file( 'colors' );
 		$less .= PageLinesLess::load_less_file( 'mixins' );
-
 		return $less;
 	}
 
@@ -150,12 +149,12 @@ class PageLinesLess {
 	private function add_constants( $pless ) {
 
 		$prepend = '';
-
 		foreach($this->constants as $key => $value)
 			$prepend .= sprintf('@%s:%s;%s', $key, $value, "\n");
-
+//Dump constants string for analysis
+		if (defined( 'PL_DEBUG_LESS'))
+			error_log(sprintf("************PAGELINES LESS LOG*************\nless constants:\n%s", $prepend), 3, PL_DEBUG_FILE);
 		return $prepend . $pless;
-
 	}
 
 	private function invert( $mode = 'dark', $delta = 5 ){

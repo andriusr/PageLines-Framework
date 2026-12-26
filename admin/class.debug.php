@@ -269,12 +269,32 @@ class PageLinesDebug {
 			return ( isset( $plugins_list ) ) ? count($plugins) . "<br />{$plugins_list}" : '';
 		}
 	}
+
+	public static function debug_set_level() {
+		$level = ploption( 'enable_debug' );
+		switch ($level) {
+			case 'templates_log':
+				define('PL_DEBUG_TEMPLATES', 1);
+				break;
+			case 'less_log':
+				define('PL_DEBUG_LESS', 1);
+				break;
+			case 'sections_log':
+				define('PL_DEBUG_SECTIONS', 1);
+				break;
+			case 'extensions_log':
+				define('PL_DEBUG_EXTENSIONS', 1);
+				break;
+			default:
+				break;
+		}
+	}
+//TODO Add function to print to regular WP log with date
 //-------- END OF CLASS --------//
 }
-//TODO: Add functions to configure debug messages
-define('PL_DEBUG', 1);
 
 if ( ! is_admin() ) {
 	if( isset( $_GET['pldebug'] ) )
 		new PageLinesDebug;
 }
+PageLinesDebug::debug_set_level();

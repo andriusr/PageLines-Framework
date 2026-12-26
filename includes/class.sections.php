@@ -686,7 +686,7 @@ class PageLinesSectionFactory {
      * @TODO document
      */
 	function register($section_class, $args) {
-		if (defined( 'PL_DEBUG'))
+		if (defined( 'PL_DEBUG_SECTIONS'))
 			error_log(sprintf("PAGELINES LOG: register: class name =%s.\n", $section_class), 3, PL_DEBUG_FILE);
 		if(class_exists($section_class))
 			$this->sections[$section_class] = new $section_class( $args );

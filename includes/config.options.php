@@ -935,10 +935,17 @@ class PageLinesOptionsArray {
 					'exp'		=> __( "Use this option to add a class to the &gt;body&lt; element of the website. This can be useful when using the same child theme on several installations or sub domains and can be used to control CSS customizations.", 'pagelines' )
 			),
 			'enable_debug' => array(
-					'default'	=> '',
+					'default'	=> 'configuration',
 					'version'	=> 'pro',
-					'type'		=> 'check',
-					'inputlabel'=> __( 'Enable debug?', 'pagelines' ),
+					'type'		=> 'select',
+					'selectvalues'	=> array(
+						'configuration'			=> array('name' => __( 'Configuration', 'pagelines') ),
+						'templates_log'			=> array('name' => __( 'Templates', 'pagelines') ),
+						'less_log'		=> array('name' => __( 'LESS/CSS', 'pagelines') ),
+						'sections_log'			=> array('name' => __( 'Sections', 'pagelines') ),
+						'extensions_log'			=> array('name' => __( 'Extensions', 'pagelines') )
+					),
+					'inputlabel'=> __( 'Enable and configure debug information', 'pagelines' ),
 					'title'		=> __( 'PageLines debug', 'pagelines' ),
 					'shortexp'	=> __( 'Show detailed settings information', 'pagelines' ),
 					'exp'		=>	sprintf( __( 'This information can be useful in the forums if you have a problem. %s', 'pagelines' ),

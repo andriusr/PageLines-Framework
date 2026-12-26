@@ -115,7 +115,7 @@ class PageLinesLayout {
 
 			$db_layout_map = ploption('layout');
 			$this->layout_map = ( $db_layout_map && is_array($db_layout_map) ) ? $db_layout_map : $this->default_layout_setup();
-			if (defined( 'PL_DEBUG'))
+			if (defined( 'PL_DEBUG_TEMPLATES'))
 				error_log(sprintf("PAGELINES LOG: layput_map: %s.\n", print_r($this->layout_map, true)), 3, PL_DEBUG_FILE);
 		}
 
