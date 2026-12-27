@@ -19,7 +19,7 @@ class PLObject {
 	* @TODO document
 	*
 	*/
-	function __contruct(){}
+	function __construct(){}
 
 
 	/**
@@ -27,7 +27,7 @@ class PLObject {
 	* @TODO document
 	*
 	*/
-	function button( $text = '&nbsp;', $type = 'button', $color = 'grey', $args ){
+	function button( $text = '&nbsp;', $type = 'button', $color = 'grey', $args = array() ){
 
 		$defaults = array(
 			'size'		=> 'normal',
@@ -88,7 +88,7 @@ class PLObject {
 * @TODO do
 *
 */
-function blink($text = '&nbsp;', $type = 'button', $color = 'grey', $args){
+function blink($text = '&nbsp;', $type = 'button', $color = 'grey', $args = array()){
 	return PLObject::button($text, $type, $color, $args);
 }
 

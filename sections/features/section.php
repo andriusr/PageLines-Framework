@@ -193,7 +193,7 @@ class PageLinesFeatures extends PageLinesSection {
 	* @TODO document
 	*
 	*/
-	function _js_feature_loop( $fmode, $fposts = array(), $clone_class ){
+	function _js_feature_loop( $fmode, $fposts = array(), $clone_class = '' ){
 
 		$count = 1;
 		$link_js = '';

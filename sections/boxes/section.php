@@ -360,7 +360,7 @@ class PageLinesBoxes extends PageLinesSection {
 	* @TODO document
 	*
 	*/
-	function _get_box_image( $bpost, $box_icon, $box_link = false, $box_thumb_size = false, $box_target){
+	function _get_box_image( $bpost, $box_icon, $box_link = false, $box_thumb_size = false, $box_target=''){
 			global $pagelines_ID;
 
 			$frame = ($this->framed) ? 'pl-imageframe' : '';
