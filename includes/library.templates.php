@@ -261,11 +261,11 @@ function pagelines_head_common(){
 
 	pagelines_source_attribution();
 
-	echo pl_source_comment('Title');
+	/* echo pl_source_comment('Title');
 
 	// Draw Page <title> Tag. We use a filter to apply the actual titles.
 
-	printf( '<title>%s</title>', wp_title( '',false ) );
+	printf( '<title>%s</title>', wp_title( '',false ) ); */
 
 	// Allow for extension deactivation of all css
 	if(!has_action('override_pagelines_css_output')){	
@@ -288,13 +288,14 @@ function pagelines_head_common(){
 	if ( ploption( 'facebook_headers' ) && ! has_action( 'disable_facebook_headers' ) && VPRO )
 		pagelines_facebook_header();
 
-	// Cufon replacement
-	pagelines_font_replacement();
+	// Cufon replacement no longer available; disable it for now and look for other otions
+	//pagelines_font_replacement();
 
 	if(ploption('load_prettify_libs'))
 		load_prettify();
+	add_action( 'wp_head', function()  {echo pl_source_comment("Title");} , 0 );
 
-	add_action( 'wp_head', function()  {echo pl_source_comment("Start >> Meta Tags and Inline Scripts", 2);} , 0 );
+	add_action( 'wp_head', function()  {echo pl_source_comment("Start >> Meta Tags and Inline Scripts", 2);} , 1 );
 
 	add_action( 'wp_print_styles', function()  {echo pl_source_comment("Styles");}, 0 );
 
@@ -364,7 +365,7 @@ function pagelines_meta_tags(){
 function pagelines_source_attribution() {
 
 	echo "\n\n<!-- ";
-	printf ( "Site Crafted Using PageLines v%s - WordPress - HTML5 ( %s ) - www.PageLines.com ", PL_CORE_VERSION, get_pagelines_credentials( 'licence' ) );
+	printf ( "Site Crafted Using PageLines v%s by %s", PL_CORE_VERSION, get_bloginfo( 'name' ) );
 
 	echo "-->\n";
 }
