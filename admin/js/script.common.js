@@ -130,6 +130,58 @@ jQuery(document).ready(function(){
 
 		});
 
+		/* Select image from Media Library wp.media() 
+		*  This code is available for WP>3.5
+		*/
+
+		jQuery('.pl_image_select_button').each(function(){
+			// Set all variables to be used in scope
+			var frame;
+			var selObject = jQuery(this);
+			var selData= selObject.parent().find('.pl_select_image_from_library');
+			var imgUrlId = selData.attr('name');
+			var btnId = selData.attr('value');
+			var imgObj = jQuery('#'+ imgUrlId);
+		
+			selObject.on( 'click', function( event ){
+				
+				event.preventDefault();
+				
+				// If the media frame already exists, reopen it.
+				if ( frame ) {
+					frame.open();
+				return;
+				}
+				
+				// Create a new media frame
+				frame = wp.media({
+					title: 'Select Image',
+					button: {
+						text: 'Use this media'
+					},
+					filterable: 'all',
+					library: { type: 'image' },
+					multiple: false 
+				});
+				// When an image is selected in the media frame...
+				frame.on( 'select', function() {
+					// Get media attachment details from the frame state
+					var attachment = frame.state().get('selection').first().toJSON();
+					console.log('Image URL: ' + attachment.url +', input id: '+ imgUrlId);
+					// Send the attachment URL to our custom image input field.
+					imgObj.val(attachment.url);
+					var previewSize = selObject.parent().find('.image_preview_size').attr('value');
+					var preSelector = 'pre_' + imgUrlId;
+					var buildReturn = '<img style="max-width:'+previewSize+'px;" class="pagelines_image_preview '+preSelector+'" id="image_'+btnId+'" src="'+attachment.url+'" alt="" />';
+					jQuery("#image_" + btnId).remove();
+					selObject.parent().after( buildReturn );
+					jQuery('img#image_' + btnId).fadeIn();
+					selObject.next('span').fadeIn();
+				});
+				frame.open();
+			});
+		});
+
 		/**
 		 * AJAX Remove Option Value
 		 */

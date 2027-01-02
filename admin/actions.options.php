@@ -208,6 +208,7 @@ function pagelines_theme_settings_scripts() {
 	//Admin panel build scripts	
 	wp_enqueue_script( 'script-pagelines-common', PL_ADMIN_JS . '/script.common.js', array( 'jquery' ), PL_CORE_VERSION );
 	wp_enqueue_script( 'script-pagelines-settings', PL_ADMIN_JS . '/script.settings.js', array( 'jquery' ), PL_CORE_VERSION );
+	wp_enqueue_media();
 	// Prettify
 	wp_enqueue_script( 'codemirror', PL_ADMIN_JS . '/codemirror/codemirror.js', array( 'jquery' ), PL_CORE_VERSION );
 	wp_enqueue_script( 'codemirror-css', PL_ADMIN_JS . '/codemirror/css/css.js', array( 'jquery' ), PL_CORE_VERSION );
@@ -549,19 +550,18 @@ function pagelines_error_messages(){
 
 $custom_attach = new PLImageUploader();
 
+#[\AllowDynamicProperties]
 class PLImageUploader{
 	function __construct() {
-		if ( isset( $_REQUEST['context'] ) && $_REQUEST['context'] == 'pl-custom-attach' ) {
-
+//This construct if for legacy media popup, WP<3.5
+		if (isset( $_REQUEST['context'] ) && ($_REQUEST['context'] == 'pl-custom-attach' )) {
 			$this->option_id = (isset( $_REQUEST['oid'] )) ? $_REQUEST['oid'] : '';
-
 			add_filter( 'attachment_fields_to_edit', array( $this, 'attachment_fields_to_edit' ), 15, 2 );
 			add_filter( 'media_upload_tabs', array( $this, 'filter_upload_tabs' ) );
 			add_filter( 'media_upload_mime_type_links', '__return_empty_array' );
 			add_action( 'media_upload_library' , array( $this, 'the_js' ), 15 );
 		}
 	}
-
 
 	function the_js(){
 		?>
@@ -579,7 +579,6 @@ class PLImageUploader{
 				parent.eval('tb_remove()')
 			});
 		});
-		</script>
 		</script>
 
 		<?php
